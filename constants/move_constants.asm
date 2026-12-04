@@ -227,7 +227,10 @@
 	const FREEZE_GLARE ; ee
 	const THUNDER_KICK ; ef
 	const FIERY_WRATH  ; f1
- 	const STRUGGLE     ; f2
+	const SHEER_COLD   ; f2
+	const ENERGY_BALL  ; f3
+	const SYNTHESIS    ; f4
+ 	const STRUGGLE     ; f5
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff

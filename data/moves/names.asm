@@ -221,5 +221,8 @@ MoveNames::
 	li "FREEZE GLARE"
 	li "THUNDER KICK"
 	li "FIERY WRATH"
+	li "SHEER COLD"
+	li "ENERGY BALL"
+	li "SYNTHESIS"
 	li "STRUGGLE"
 	assert_list_length NUM_ATTACKS

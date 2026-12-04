@@ -1,15 +1,15 @@
 RockTunnelB1FWildMons:
 	def_grass_wildmons 15 ; encounter rate
-	db 16, ZUBAT
-	db 17, ZUBAT
-	db 17, GEODUDE
-	db 15, MACHOP
-	db 16, GEODUDE
-	db 18, ZUBAT
-	db 17, MACHOP
-	db 17, ONIX
-	db 13, ONIX
-	db 18, GEODUDE
+	db 35, ZUBAT
+	db 35, GEODUDE
+	db 35, MACHOP
+	db 35, KOFFING
+	db 35, GRIMER
+	db 35, RHYHORN
+	db 35, ONIX
+	db 35, PARAS
+	db 35, PARAS
+	db 35, PARAS
 	end_grass_wildmons
 
 	def_water_wildmons 0 ; encounter rate

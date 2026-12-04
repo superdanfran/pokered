@@ -65,8 +65,11 @@ YoungsterData:
 	end_trainer
 
 ; SS Anne 1F Rooms
-	def_trainer 8, 28
-	tr_mon LICKITUNG
+	def_trainer 8, 32
+	tr_mon ARBOK
+		tr_moves GLARE, EARTHQUAKE, SLUDGE_BOMB
+	tr_mon SANDSLASH
+		tr_moves EARTHQUAKE, ROCK_SLIDE, AERIAL_ACE
 	end_trainer
 
 ; Route 11
@@ -183,14 +186,18 @@ BugCatcherData:
 	end_trainer
 
 ; Route 6
-	def_trainer 10, 24
-	tr_mon BUTTERFREE
-	tr_mon BEEDRILL
-	tr_mon PARASECT
+	def_trainer 10, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 30,  BUTTERFREE
+		tr_moves X_SCISSOR, DRILL_RUN, SLUDGE_BOMB, AERIAL_ACE
+	tr_mon 30, PARASECT
+		tr_moves SPORE, X_SCISSOR, GIGA_DRAIN
+	tr_mon 30, VENOMOTH
+		tr_moves PSYCHIC_M, LEECH_LIFE, MOONLIGHT, DARK_PULSE
 	end_trainer
 
-	def_trainer 11, 100
-	tr_mon WEEDLE
+	def_trainer 11, 32
+	tr_mon BUTTERFREE
+		tr_moves SLEEP_POWDER, GIGA_DRAIN, PSYCHIC_M
 	end_trainer
 
 ; Unused
@@ -201,15 +208,22 @@ BugCatcherData:
 	end_trainer
 
 ; Route 9
-	def_trainer 13, 100
-	tr_mon KAKUNA
-	tr_mon METAPOD
+	def_trainer 13, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 46, BEEDRILL
+		tr_moves TWINEEDLE, CROSS_POISON, DRILL_RUN
+	tr_mon 42, DRAGONAIR
+		tr_moves THUNDER_WAVE, TWISTER, EXTREMESPEED
+	tr_mon 44, VENOMOTH
+		tr_moves TOXIC, INFESTATION, SLUDGE_BOMB, GIGA_DRAIN
+	tr_mon 44, PINSIR
+		tr_moves X_SCISSOR, EARTHQUAKE, ROCK_TOMB, GUILLOTINE
 	end_trainer
 
-	def_trainer 14, 39
-	tr_mon VENOMOTH
-	tr_mon SCYTHER
-	tr_mon PINSIR
+	def_trainer 14, 44
+	tr_mon BUTTERFREE
+		tr_moves SLEEP_POWDER, STUN_SPORE, GIGA_DRAIN, PSYCHIC_M
+	tr_mon SCIZOR
+		tr_moves IRON_HEAD, X_SCISSOR, SWORDS_DANCE, AGILITY
 	end_trainer
 
 
@@ -289,9 +303,11 @@ LassData:
 	end_trainer
 
 ; SS Anne 1F Rooms
-	def_trainer 11, 18
-	tr_mon PIDGEY
-	tr_mon NIDORAN_F
+	def_trainer 11, 32
+	tr_mon PIDGEOT
+		tr_moves RAZOR_WIND, WINGBEAT, QUICK_ATTACK
+	tr_mon RATICATE
+		tr_moves SUCKER_PUNCH, QUICK_ATTACK, SHADOW_BALL
 	end_trainer
 
 ; SS Anne 2F Rooms
@@ -340,14 +356,18 @@ LassData:
 SailorData:
 	def_trainer_class SAILOR
 ; SS Anne Stern
-	def_trainer 1, 18
-	tr_mon MACHOP
-	tr_mon SHELLDER
+	def_trainer 1, 32
+	tr_mon MACHOKE
+		tr_moves BODY_SLAM, SUBMISSION, EARTHQUAKE, ROCK_SLIDE
+	tr_mon TENTACRUEL
+		tr_moves ICE_BEAM, TOXIC, WRAP, BUBBLEBEAM
 	end_trainer
 
-	def_trainer 2, 17
-	tr_mon MACHOP
-	tr_mon TENTACOOL
+	def_trainer 2, 32
+	tr_mon CLOYSTER
+		tr_moves SPIKE_CANNON, SCALD, SMART_STRIKE, DRILL_RUN
+	tr_mon LICKITUNG
+		tr_moves BODY_SLAM, WRAP, FLAMETHROWER
 	end_trainer
 
 ; SS Anne B1F Rooms
@@ -377,9 +397,11 @@ SailorData:
 	end_trainer
 
 ; Vermilion Gym
-	def_trainer 8, 21
-	tr_mon PIKACHU
-	tr_mon PIKACHU
+	def_trainer 8, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 36, GOLDUCK
+		tr_moves AMNESIA, WATERFALL, PSYCHIC_M
+	tr_mon 38, PIKACHU
+		tr_moves VOLT_TACKLE, SURF
 	end_trainer
 
 
@@ -410,13 +432,16 @@ JrTrainerMData:
 	end_trainer
 
 ; Route 6
-	def_trainer 4, 20
-	tr_mon SQUIRTLE
+	def_trainer 4, 34
+	tr_mon WARTORTLE
+		tr_moves ICE_BEAM, DRAGON_PULSE, WATERFALL, DIG
 	end_trainer
 
-	def_trainer 5, 16
-	tr_mon SPEAROW
-	tr_mon RATICATE
+	def_trainer 5, 30
+	tr_mon NIDOKING
+		tr_moves LOVELY_KISS, DRILL_RUN, SLUDGE, DRILL_PECK
+	tr_mon FEAROW
+		tr_moves WINGBEAT, DRILL_RUN, FEINT_ATTACK
 	end_trainer
 
 ; Unused
@@ -427,16 +452,22 @@ JrTrainerMData:
 	end_trainer
 
 ; Route 9
-	def_trainer 7, 21
-	tr_mon GROWLITHE
-	tr_mon CHARMANDER
+	def_trainer 7, 42
+	tr_mon ARCANINE
+		tr_moves HEAD_SMASH, FLARE_BLITZ, EXTREMESPEED, WILL_O_WISP
+	tr_mon RAPIDASH
+		tr_moves SOLARBEAM, PSYCHIC_M, WILL_O_WISP, FLARE_BLITZ
+	tr_mon CHARIZARD
+		tr_moves FIRE_BLAST, DRAGON_PULSE, WINGBEAT, SOLARBEAM
 	end_trainer
 
-	def_trainer 8, 19
-	tr_mon RATTATA
-	tr_mon DIGLETT
-	tr_mon EKANS
-	tr_mon SANDSHREW
+	def_trainer 8, 42
+	tr_mon FLAREON
+		tr_moves FLAMETHROWER, SHADOW_BALL, CHARM_VOICE, BODY_SLAM
+	tr_mon GOLDUCK
+		tr_moves WATERFALL, AMNESIA, PSYCHIC_M
+	tr_mon DUGTRIO
+		tr_moves EARTHQUAKE, ROCK_SLIDE
 	end_trainer
 
 ; Route 12
@@ -459,15 +490,18 @@ JrTrainerFData:
 	end_trainer
 
 ; Route 6
-	def_trainer 2, 16
-	tr_mon RATTATA
-	tr_mon PIKACHU
+	def_trainer 2, 32
+	tr_mon MAROWAK
+		tr_moves SHADOW_PUNCH, BONEMERANG, ROCK_SLIDE, BODY_SLAM
+	tr_mon POLIWHIRL
+		tr_moves HYPNOSIS, DRAIN_PUNCH, BODY_SLAM, WATERFALL
 	end_trainer
 
-	def_trainer 3, 16
-	tr_mon PIDGEY
-	tr_mon PIDGEY
-	tr_mon PIDGEY
+	def_trainer 3, 30
+	tr_mon RATICATE
+		tr_moves HYPER_FANG, SLUDGE, SHADOW_BALL
+	tr_mon NIDOQUEEN
+		tr_moves SHOCK_WAVE, ICE_BEAM, SUCKER_PUNCH
 	end_trainer
 
 ; Unused
@@ -476,21 +510,34 @@ JrTrainerFData:
 	end_trainer
 
 ; Route 9
-	def_trainer 5, 18
-	tr_mon ODDISH
-	tr_mon BELLSPROUT
-	tr_mon ODDISH
-	tr_mon BELLSPROUT
+	def_trainer 5, 42
+	tr_mon BELLOSSOM
+		tr_moves MAGICAL_LEAF, MOONBLAST, MOONLIGHT, STUN_SPORE
+	tr_mon NINETALES
+		tr_moves FLAMETHROWER, PSYCHIC_M, WILL_O_WISP, DARK_PULSE
+	tr_mon VILEPLUME
+		tr_moves GIGA_DRAIN, TOXIC, SLUDGE_BOMB, MOONBLAST
+	tr_mon ELECTRODE
+		tr_moves THUNDERBOLT, THUNDER_WAVE, ENERGY_BALL, EXPLOSION
 	end_trainer
 
-	def_trainer 6, 23
-	tr_mon MEOWTH
+	def_trainer 6, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 43, VAPOREON
+		tr_moves SCALD, ICY_WIND, REST, CHARM_VOICE
+	tr_mon 44, WIGGLYTUFF
+		tr_moves BODY_SLAM, PLAY_ROUGH, SHADOW_BALL, DRAIN_PUNCH
+	tr_mon 43, MAROWAK
+		tr_moves EARTHQUAKE, ROCK_SLIDE, SHADOW_BALL, WILL_O_WISP
+	tr_mon 44, PIKACHU
+		tr_moves VOLT_TACKLE, DRAIN_KISS, SURF
 	end_trainer
 
 ; Route 10
-	def_trainer 7, 20
-	tr_mon PIKACHU
-	tr_mon CLEFAIRY
+	def_trainer 7, 44
+	tr_mon PIDGEOT
+		tr_moves RAZOR_WIND, WINGBEAT, TWISTER
+	tr_mon MAROWAK
+		tr_moves EARTHQUAKE, SHADOW_BALL, WILL_O_WISP, BODY_SLAM
 	end_trainer
 
 	def_trainer 8, 21
@@ -601,9 +648,11 @@ JrTrainerFData:
 PokemaniacData:
 	def_trainer_class POKEMANIAC
 ; Route 10
-	def_trainer 1, 30
-	tr_mon RHYHORN
-	tr_mon LICKITUNG
+	def_trainer 1, 44
+	tr_mon FARFETCHD
+		tr_moves SKY_ATTACK, SUBMISSION
+	tr_mon ELECTRODE
+		tr_moves GIGA_DRAIN, SUCKER_PUNCH, THUNDERBOLT, THUNDER_WAVE
 	end_trainer
 
 	def_trainer 2, 20
@@ -753,15 +802,22 @@ HikerData:
 	end_trainer
 
 ; Route 9
-	def_trainer 5, 21
-	tr_mon GEODUDE
-	tr_mon ONIX
+	def_trainer 5, 42
+	tr_mon MACHOKE
+		tr_moves DRAIN_PUNCH, HARDEN, DIZZY_PUNCH, SHADOW_PUNCH
+	tr_mon GRAVELER
+		tr_moves HEAD_SMASH, EARTHQUAKE, HARDEN, EXPLOSION
+	tr_mon HAUNTER
+		tr_moves DARK_PULSE, SHADOW_BALL, FIRE_PUNCH, THUNDERPUNCH
 	end_trainer
 
-	def_trainer 6, 20
-	tr_mon GEODUDE
-	tr_mon MACHOP
-	tr_mon GEODUDE
+	def_trainer 6, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 42, ONIX
+		tr_moves HEAD_SMASH, AGILITY, IRON_HEAD
+	tr_mon 40, FARFETCHD ;meant to be sirfetchd
+		tr_moves CROSS_CHOP, WINGBEAT, SLASH, FOCUS_ENERGY
+	tr_mon 42, KABUTOPS
+		tr_moves X_SCISSOR, AERIAL_ACE, SCALD, ROCK_TOMB
 	end_trainer
 
 ; Route 10
@@ -787,9 +843,13 @@ HikerData:
 	end_trainer
 
 ; Route 9/Rock Tunnel B1F
-	def_trainer 11, 20
-	tr_mon MACHOP
-	tr_mon ONIX
+	def_trainer 11, 42
+	tr_mon RHYDON
+		tr_moves ROCK_SLIDE, DRILL_RUN, SMART_STRIKE, DRAGON_PULSE
+	tr_mon CLEFABLE
+		tr_moves MOONBLAST, MOONLIGHT, SEISMIC_TOSS, DRAIN_PUNCH
+	tr_mon HITMONCHAN
+		tr_moves DRAIN_PUNCH, BULLET_PUNCH, MACH_PUNCH, ROCK_SLIDE
 	end_trainer
 
 ; Rock Tunnel 1F
@@ -1223,9 +1283,13 @@ CueBallData:
 GamblerData:
 	def_trainer_class GAMBLER
 ; Route 11
-	def_trainer 1, 18
-	tr_mon POLIWAG
-	tr_mon HORSEA
+	def_trainer 1, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 32, POLIWHIRL
+		tr_moves FISSURE, BODY_SLAM, BUBBLEBEAM
+	tr_mon 30, MR_MIME
+		tr_moves SHEER_COLD, THUNDER_WAVE, PSYWAVE
+	tr_mon 32, KINGLER
+		tr_moves GUILLOTINE, CRABHAMMER, BODY_SLAM
 	end_trainer
 
 	def_trainer 2, 18
@@ -1386,10 +1450,11 @@ PsychicData:
 RockerData:
 	def_trainer_class ROCKER
 ; Vermilion Gym
-	def_trainer 1, 20
-	tr_mon VOLTORB
-	tr_mon MAGNEMITE
-	tr_mon VOLTORB
+	def_trainer 1, 36
+	tr_mon ELECTABUZZ
+		tr_moves ICE_PUNCH, CROSS_CHOP, SHOCK_WAVE
+	tr_mon TENTACRUEL
+		tr_moves GIGA_DRAIN, SCALD, WRAP
 	end_trainer
 
 ; Route 12
@@ -2457,19 +2522,24 @@ SabrinaData:
 GentlemanData:
 	def_trainer_class GENTLEMAN
 ; SS Anne 1F Rooms
-	def_trainer 1, 18
-	tr_mon GROWLITHE
-	tr_mon GROWLITHE
+	def_trainer 1, 32
+	tr_mon ARCANINE
+		tr_moves ROCK_SLIDE, FLAMETHROWER, EXTREMESPEED
+	tr_mon BELLOSSOM
+		tr_moves MOONBLAST, GIGA_DRAIN, SYNTHESIS
 	end_trainer
 
-	def_trainer 2, 19
-	tr_mon NIDORAN_M
-	tr_mon NIDORAN_F
+	def_trainer 2, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 33, PIKACHU
+		tr_moves THUNDERBOLT, SURF, FLASH, BODY_SLAM
+	tr_mon 32, GLACEON
+		tr_moves ICY_WIND, CHARM_VOICE, QUICK_ATTACK
 	end_trainer
 
 ; SS Anne 2F Rooms/Vermilion Gym
-	def_trainer 3, 23
-	tr_mon PIKACHU
+	def_trainer 3, 36
+	tr_mon PERSIAN
+		tr_moves THUNDERBOLT, SUCKER_PUNCH
 	end_trainer
 
 ; Unused

@@ -1,26 +1,15 @@
 Route11WildMons:
 	def_grass_wildmons 15 ; encounter rate
-IF DEF(_RED)
-	db 14, EKANS
-	db 15, SPEAROW
-	db 12, EKANS
-	db  9, DROWZEE
-	db 13, SPEAROW
-	db 13, DROWZEE
-	db 15, EKANS
-ENDC
-IF DEF(_BLUE)
-	db 14, SANDSHREW
-	db 15, SPEAROW
-	db 12, SANDSHREW
-	db  9, DROWZEE
-	db 13, SPEAROW
-	db 13, DROWZEE
-	db 15, SANDSHREW
-ENDC
-	db 17, SPEAROW
-	db 11, DROWZEE
-	db 15, DROWZEE
+	db 25, SPEAROW
+	db 25, DODUO
+	db 25, FARFETCHD
+	db 25, SANDSHREW
+	db 25, MAGNEMITE
+	db 25, VOLTORB
+	db 25, KOFFING
+	db 25, GRIMER
+	db 25, VULPIX
+	db 25, VULPIX
 	end_grass_wildmons
 
 	def_water_wildmons 0 ; encounter rate

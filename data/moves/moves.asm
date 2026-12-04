@@ -232,5 +232,8 @@ Moves:
 	move FREEZE_GLARE, FREEZE_SIDE_EFFECT1,         90, PSYCHIC_TYPE, 100, 10
 	move THUNDER_KICK, DEFENSE_DOWN_SIDE_EFFECT_CERT, 90, FIGHTING,   100, 10
 	move FIERY_WRATH,  FLINCH_SIDE_EFFECT1,         90, DARK,         100, 10
+	move SHEER_COLD,   OHKO_EFFECT,					 1, ICE, 		   30,  1
+	move ENERGY_BALL,  SPECIAL_DOWN_SIDE_EFFECT3,   90, GRASS,        100, 10
+	move SYNTHESIS,    HEAL_EFFECT,                  0, GRASS,        100,  2
 	move STRUGGLE,     RECOIL_EFFECT,               50, NORMAL,       100, 10
 	assert_table_length NUM_ATTACKS

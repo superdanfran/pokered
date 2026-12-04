@@ -1,28 +1,15 @@
 Route7WildMons:
 	def_grass_wildmons 15 ; encounter rate
-	db 19, PIDGEY
-IF DEF(_RED)
-	db 19, ODDISH
-	db 17, MANKEY
-	db 22, ODDISH
-	db 22, PIDGEY
-	db 18, MANKEY
-	db 18, GROWLITHE
-	db 20, GROWLITHE
-	db 19, MANKEY
-	db 20, MANKEY
-ENDC
-IF DEF(_BLUE)
-	db 19, BELLSPROUT
-	db 17, MEOWTH
-	db 22, BELLSPROUT
-	db 22, PIDGEY
-	db 18, MEOWTH
-	db 18, VULPIX
-	db 20, VULPIX
-	db 19, MEOWTH
-	db 20, MEOWTH
-ENDC
+	db 38, PIDGEOTTO
+	db 38, DODUO
+	db 38, PORYGON
+	db 38, IVYSAUR
+	db 38, WARTORTLE
+	db 38, CHARMELEON
+	db 38, NIDORINA
+	db 38, NIDORINO
+	db 38, DITTO
+	db 38, DITTO
 	end_grass_wildmons
 
 	def_water_wildmons 0 ; encounter rate
