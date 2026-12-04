@@ -98,7 +98,7 @@ MoveNames::
 	li "MEDITATE"
 	li "AGILITY"
 	li "QUICK ATTACK"
-	li "RAGE"
+	li "RAGE FIST"
 	li "TELEPORT"
 	li "NIGHT SHADE"
 	li "MIMIC"

@@ -70,24 +70,36 @@ YoungsterData:
 	end_trainer
 
 ; Route 11
-	def_trainer 9, 24
-	tr_mon RATICATE
+	def_trainer 9, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 32, RATICATE
+		tr_moves HYPER_FANG, SUCKER_PUNCH, FOCUS_ENERGY
+	tr_mon 33, FEAROW
+		tr_moves DRILL_PECK, DRILL_RUN, RAZOR_WIND
+	tr_mon 32, GOLDUCK
+		tr_moves WATERFALL, AMNESIA, PSYCHIC_M
 	end_trainer
 
-	def_trainer 10, 25
-	tr_mon SANDSHREW
-	tr_mon GOLBAT
+	def_trainer 10, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 33, PRIMEAPE
+		tr_moves RAGE, CROSS_CHOP, FOCUS_ENERGY, BODY_SLAM
+	tr_mon 30, ARCANINE
+		tr_moves FLAMETHROWER, ROCK_SLIDE, EXTREMESPEED, WILL_O_WISP
+	tr_mon 32, SCYTHER
+		tr_moves X_SCISSOR, WINGBEAT, FOCUS_ENERGY, QUICK_ATTACK
 	end_trainer
 
-	def_trainer 11, 24
-	tr_mon FARFETCHD
-	tr_mon NIDOQUEEN
+	def_trainer 11, 32
+	tr_mon, SANDSLASH
+		tr_moves DRILL_RUN, ROCK_SLIDE, SLASH, SAND_ATTACK
+	tr_mon, VILEPLUME
+		tr_moves MAGICAL_LEAF, SLUDGE_BOMB, STUN_SPORE
 	end_trainer
 
-	def_trainer 12, 24
-	tr_mon RATICATE
-	tr_mon FEAROW
-	tr_mon NINETALES
+	def_trainer 12, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 32, RAICHU
+		tr_moves THUNDERBOLT, SURF, QUICK_ATTACK, THUNDER_WAVE
+	tr_mon 34, VENOMOTH
+		tr_moves STUN_SPORE, INFESTATION, LEECH_LIFE
 	end_trainer
 
 ; Unused
