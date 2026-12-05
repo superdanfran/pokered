@@ -1145,7 +1145,7 @@ MagnezoneDexEntry:
 MukDexEntry:
 	db "SLUDGE@"
 	db 3,11
-	dw 660
+	dw 670
 	text_far _MukDexEntry
 	text_end
 

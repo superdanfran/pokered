@@ -546,15 +546,18 @@ JrTrainerFData:
 	end_trainer
 
 ; Rock Tunnel B1F
-	def_trainer 9, 21
-	tr_mon JIGGLYPUFF
-	tr_mon PIDGEY
-	tr_mon MEOWTH
+	def_trainer 9, 42
+	tr_mon VENUSAUR
+		tr_moves SLEEP_POWDER, GIGA_DRAIN, SLUDGE_BOMB, DOUBLE_TEAM
+	tr_mon SEADRA
+		tr_moves DRAGON_PULSE, SCALD, ICY_WIND
 	end_trainer
 
-	def_trainer 10, 22
-	tr_mon ODDISH
-	tr_mon BULBASAUR
+	def_trainer 10, 44
+	tr_mon WIGGLYTUFF
+		tr_moves PLAY_ROUGH, DARK_PULSE, DRAIN_PUNCH, BODY_SLAM
+	tr_mon CLEFABLE
+		tr_moves MOONBLAST, MOONLIGHT, FLAMETHROWER, ICY_WIND
 	end_trainer
 
 ; Celadon Gym
@@ -597,22 +600,25 @@ JrTrainerFData:
 	end_trainer
 
 ; Rock Tunnel 1F
-	def_trainer 17, 22
-	tr_mon BELLSPROUT
-	tr_mon CLEFAIRY
+	def_trainer 17, 44
+	tr_mon TANGELA
+		tr_moves GIGA_DRAIN, STUN_SPORE, INFESTATION
+	tr_mon SEAKING
+		tr_moves AGILITY, WATERFALL, DRILL_PECK, DRILL_RUN
 	end_trainer
 
-	def_trainer 18, 20
-	tr_mon MEOWTH
-	tr_mon ODDISH
-	tr_mon PIDGEY
+	def_trainer 18, 44
+	tr_mon FEAROW
+		tr_moves DRILL_RUN, DRILL_PECK, WINGBEAT
+	tr_mon BELLOSSOM
+		tr_moves GIGA_DRAIN, MOONBLAST, SLEEP_POWDER
 	end_trainer
 
-	def_trainer 19, 19
-	tr_mon PIDGEY
-	tr_mon RATTATA
-	tr_mon RATTATA
-	tr_mon BELLSPROUT
+	def_trainer 19, 44
+	tr_mon JOLTEON
+		tr_moves THUNDERBOLT, BODY_SLAM, SHADOW_BALL, CHARM_VOICE
+	tr_mon NIDOQUEEN
+		tr_moves DRILL_RUN, SLUDGE_BOMB, MOONLIGHT, CRUNCH
 	end_trainer
 
 ; Route 15
@@ -661,19 +667,23 @@ PokemaniacData:
 	end_trainer
 
 ; Rock Tunnel B1F
-	def_trainer 3, 20
-	tr_mon SLOWPOKE
-	tr_mon SLOWPOKE
-	tr_mon SLOWPOKE
+	def_trainer 3, 42
+	tr_mon BLASTOISE
+		tr_moves SCALD, BODY_SLAM, DRAGON_PULSE, SHOCK_WAVE
+	tr_mon NIDOKING
+		tr_moves DRILL_RUN, SLUDGE_BOMB, DRAGON_PULSE, SHOCK_WAVE
 	end_trainer
 
-	def_trainer 4, 22
-	tr_mon CHARMANDER
-	tr_mon CUBONE
+	def_trainer 4, 42
+	tr_mon CHARIZARD
+		tr_moves DRAGON_PULSE, SOLARBEAM, FLAMETHROWER, WINGBEAT
+	tr_mon MAROWAK
+		tr_moves SHADOW_BALL, EARTHQUAKE, ROCK_SLIDE
 	end_trainer
 
-	def_trainer 5, 25
-	tr_mon SLOWPOKE
+	def_trainer 5, 44
+	tr_mon KANGASKHAN
+		tr_moves BODY_SLAM, EARTHQUAKE, AERIAL_ACE, ROCK_TOMB
 	end_trainer
 
 ; Victory Road 2F
@@ -684,9 +694,11 @@ PokemaniacData:
 	end_trainer
 
 ; Rock Tunnel 1F
-	def_trainer 7, 23
-	tr_mon CUBONE
-	tr_mon SLOWPOKE
+	def_trainer 7, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 42, SLOWBRO
+		tr_moves SLUDGE_BOMB, SCALD, ICY_WIND, SHADOW_BALL
+	tr_mon 44, RHYDON
+		tr_moves DRILL_RUN, SMART_STRIKE, ROCK_SLIDE
 	end_trainer
 
 
@@ -832,14 +844,18 @@ HikerData:
 	end_trainer
 
 ; Rock Tunnel B1F
-	def_trainer 9, 21
-	tr_mon GEODUDE
-	tr_mon GEODUDE
-	tr_mon GRAVELER
+	def_trainer 9, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 50, GEODUDE
+		tr_moves EXPLOSION
+	tr_mon 42, PERSIAN
+		tr_moves METAL_CLAW, PLAY_ROUGH, NIGHT_SLASH
 	end_trainer
 
-	def_trainer 10, 25
-	tr_mon GEODUDE
+	def_trainer 10, 42
+	tr_mon KABUTOPS
+		tr_moves SCALD, X_SCISSOR, GIGA_DRAIN, ROCK_SLIDE
+	tr_mon SCYTHER
+		tr_moves X_SCISSOR, WINGBEAT, AGILITY, SWORDS_DANCE
 	end_trainer
 
 ; Route 9/Rock Tunnel B1F
@@ -853,22 +869,27 @@ HikerData:
 	end_trainer
 
 ; Rock Tunnel 1F
-	def_trainer 12, 19
-	tr_mon GEODUDE
-	tr_mon MACHOP
-	tr_mon GEODUDE
-	tr_mon GEODUDE
+	def_trainer 12, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 44, RATICATE
+		tr_moves SUCKER_PUNCH, HYPER_FANG, SLUDGE_BOMB, SHADOW_BALL
+	tr_mon 42, GOLEM
+		tr_moves EXPLOSION, EARTHQUAKE, HEAD_SMASH
 	end_trainer
 
-	def_trainer 13, 20
+	def_trainer 13, 42
 	tr_mon ONIX
-	tr_mon ONIX
-	tr_mon GEODUDE
+		tr_moves HEAD_SMASH, AGILITY
+	tr_mon PINSIR
+		tr_moves X_SCISSOR, GUILLOTINE, ROCK_TOMB, SUBMISSION
+	tr_mon SANDSLASH
+		tr_moves X_SCISSOR, EARTHQUAKE, ROCK_SLIDE
 	end_trainer
 
-	def_trainer 14, 21
-	tr_mon GEODUDE
-	tr_mon GRAVELER
+	def_trainer 14, 44
+	tr_mon HITMONLEE
+		tr_moves EARTHQUAKE, ROCK_SLIDE, SUCKER_PUNCH, SUBMISSION
+	tr_mon HITMONCHAN
+		tr_moves DRAIN_PUNCH, BULLET_PUNCH, SWORDS_DANCE
 	end_trainer
 
 
@@ -2399,7 +2420,7 @@ BrockData:
 	tr_mon 15, OMANYTE
 		tr_moves ICE_BEAM, WATERFALL, ROCK_SLIDE
 	tr_mon 15, VULPIX
-		tr_moves HYPNOSIS, FLAMETHROWER, WILL_O_WISP
+		tr_moves HYPNOSIS, FIRE_SPIN, WILL_O_WISP, EMBER
 	tr_mon 15, CUBONE
 		tr_moves BONEMERANG, HEADBUTT, ROCK_SLIDE
 	tr_mon 15, ZUBAT
