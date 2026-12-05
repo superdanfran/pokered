@@ -155,10 +155,10 @@ PokedexEntryPointers:
 	dw BulbasaurDexEntry
 	dw VenusaurDexEntry
 	dw TentacruelDexEntry
-	dw MissingNoDexEntry
+	dw ScreamTailDexEntry
 	dw GoldeenDexEntry
 	dw SeakingDexEntry
-	dw MissingNoDexEntry
+	dw SandyShocksDexEntry
 	dw MissingNoDexEntry
 	dw MissingNoDexEntry
 	dw MissingNoDexEntry
@@ -1282,6 +1282,13 @@ TentacruelDexEntry:
 	text_far _TentacruelDexEntry
 	text_end
 
+ScreamTailDexEntry:
+    db "PARADOX@"
+	db 3,11
+	dw 180
+	text_far _ScreamTailDexEntry
+	text_end
+
 GoldeenDexEntry:
 	db "GOLDFISH@"
 	db 2,0
@@ -1294,6 +1301,13 @@ SeakingDexEntry:
 	db 4,3
 	dw 860
 	text_far _SeakingDexEntry
+	text_end
+
+SandyShocksDexEntry:
+    db "PARADOX@"
+	db 7,7
+	dw 1320
+	text_far _SandyShocksDexEntry
 	text_end
 
 PonytaDexEntry:

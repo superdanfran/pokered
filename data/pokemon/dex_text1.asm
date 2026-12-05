@@ -1485,6 +1485,16 @@ _TentacruelDexEntry::
 	next "immobilize prey"
 	dex
 
+_ScreamTailDexEntry::
+	text "It resembles a"
+	next "creature depicted"
+	next "in a strange book,"
+
+	page "believed to be a"
+	next "JIGGLYPUFF from"
+	next "ancient times"
+	dex
+
 _GoldeenDexEntry::
 	text "Its tail fin"
 	next "billows like an"
@@ -1503,6 +1513,16 @@ _SeakingDexEntry::
 	page "swimming power-"
 	next "fully up rivers"
 	next "and creeks"
+	dex
+
+_SandyShocksDexEntry::
+	text "Shares many traits"
+	next "with an ancient"
+	next "MAGNETON described"
+
+	page "in a mysterious"
+	next "book, but little"
+	next "else is known"
 	dex
 
 _PonytaDexEntry::

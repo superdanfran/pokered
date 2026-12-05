@@ -224,6 +224,7 @@ AttackAnimationPointers:
 	dw SheerColdAnim
 	dw EnergyBallAnim
 	dw SynthesisAnim
+	dw MementoAnim
 	dw StruggleAnim
 	assert_table_length NUM_ATTACKS
 	dw ShowPicAnim
@@ -1205,6 +1206,7 @@ CrabHammerAnim:
 	battle_anim NO_MOVE, SUBANIM_0_SLICE_BOTH_SIDES, 0, 6
 	db -1 ; end
 
+MementoAnim:
 ExplosionAnim:
 	battle_anim EXPLOSION, SUBANIM_1_SELFDESTRUCT, 1, 3
 	db -1 ; end

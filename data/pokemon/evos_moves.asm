@@ -165,10 +165,10 @@ EvosMovesPointerTable:
 	dw BulbasaurEvosMoves
 	dw VenusaurEvosMoves
 	dw TentacruelEvosMoves
-	dw MissingNo9CEvosMoves
+	dw ScreamTailEvosMoves
 	dw GoldeenEvosMoves
 	dw SeakingEvosMoves
-	dw MissingNo9FEvosMoves
+	dw SandyShocksEvosMoves
 	dw MissingNoA0EvosMoves
 	dw MissingNoA1EvosMoves
 	dw MissingNoA2EvosMoves
@@ -1834,7 +1834,7 @@ TentacruelEvosMoves:
 	db 50, HYDRO_PUMP
 	db 0
 
-MissingNo9CEvosMoves:
+ScreamTailEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
@@ -1865,7 +1865,7 @@ SeakingEvosMoves:
 	db 54, AGILITY
 	db 0
 
-MissingNo9FEvosMoves:
+SandyShocksEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset

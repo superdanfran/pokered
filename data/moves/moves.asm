@@ -195,7 +195,7 @@ Moves:
 	move NIGHT_SLASH,  NO_ADDITIONAL_EFFECT,        70, DARK,         100, 20
 	move FEINT_ATTACK, SWIFT_EFFECT,				40, DARK,         100, 15
 	move BULLET_PUNCH, NO_ADDITIONAL_EFFECT,        40, STEEL,        100, 15
-	move FLASH_CANNON, SPECIAL_DOWN_SIDE_EFFECT3,	80, STEEL,        100, 15
+	move FLASH_CANNON, SPECIAL_DOWN_SIDE_EFFECT1,	80, STEEL,        100, 15
 	move METAL_CLAW,   NO_ADDITIONAL_EFFECT,        50, STEEL,        100, 20
 	move IRON_HEAD,    FLINCH_SIDE_EFFECT1,         80, STEEL,        100, 15
 	move SMART_STRIKE, SWIFT_EFFECT,				70, STEEL,        100, 15
@@ -235,5 +235,6 @@ Moves:
 	move SHEER_COLD,   OHKO_EFFECT,					 1, ICE, 		   30,  1
 	move ENERGY_BALL,  SPECIAL_DOWN_SIDE_EFFECT3,   90, GRASS,        100, 10
 	move SYNTHESIS,    HEAL_EFFECT,                  0, GRASS,        100,  2
+	move MEMENTO,      EXPLODE_EFFECT,			   170, DARK,         100,  1
 	move STRUGGLE,     RECOIL_EFFECT,               50, NORMAL,       100, 10
 	assert_table_length NUM_ATTACKS

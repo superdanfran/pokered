@@ -162,10 +162,10 @@
 	const BULBASAUR          ; $99
 	const VENUSAUR           ; $9A
 	const TENTACRUEL         ; $9B
-	const_skip               ; $9C
+	const SCREAMTAIL         ; $9C
 	const GOLDEEN            ; $9D
 	const SEAKING            ; $9E
-	const_skip               ; $9F
+	const SANDYSHOCKS        ; $9F
 	const_skip               ; $A0
 	const_skip               ; $A1
 	const_skip               ; $A2

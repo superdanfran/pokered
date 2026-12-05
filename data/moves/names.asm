@@ -224,5 +224,6 @@ MoveNames::
 	li "SHEER COLD"
 	li "ENERGY BALL"
 	li "SYNTHESIS"
+	li "MEMENTO"
 	li "STRUGGLE"
 	assert_list_length NUM_ATTACKS

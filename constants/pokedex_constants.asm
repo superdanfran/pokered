@@ -182,5 +182,7 @@
 	const DEX_BLISSEY    ; 176
 	const DEX_ANNIHILAPE ; 177
 	const DEX_POLITOED   ; 178
+	const DEX_SCREAMTAIL ; 179
+	const DEX_SANDYSHOCKS ; 180
 
 DEF NUM_POKEMON EQU const_value - 1

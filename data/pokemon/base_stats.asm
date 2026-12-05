@@ -178,4 +178,6 @@ INCLUDE "data/pokemon/base_stats/magnezone.asm"
 INCLUDE "data/pokemon/base_stats/blissey.asm"
 INCLUDE "data/pokemon/base_stats/annihilape.asm"
 INCLUDE "data/pokemon/base_stats/politoed.asm"
+INCLUDE "data/pokemon/base_stats/screamtail.asm"
+INCLUDE "data/pokemon/base_stats/sandyshocks.asm"
 	assert_table_length NUM_POKEMON

@@ -178,4 +178,6 @@ MonPartyData:
 	nybble ICON_FAIRY     ; Blissey
 	nybble ICON_MON       ; Annihilape
 	nybble ICON_MON       ; Politoed
+	nybble ICON_FAIRY     ; Scream Tail
+	nybble ICON_BALL      ; Sandy Shocks
 	end_nybble_array NUM_POKEMON

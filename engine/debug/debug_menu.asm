@@ -97,7 +97,7 @@ TestBattle: ; unreferenced except in _DEBUG
 	ld [hl], a
 
 	; Give the player a level 20 Rhydon.
-	ld a, ARTICUNO
+	ld a, LEAFEON
 	ld [wCurPartySpecies], a
 	ld a, 50
 	ld [wCurEnemyLevel], a
@@ -108,12 +108,12 @@ TestBattle: ; unreferenced except in _DEBUG
 
 	; This function gives you a way to waste a turn, never know when you'll need it.
 	; Alternatively, add a move to test.
-	ld hl, wPartyMon1Moves
-	ld a, SPLASH
-	ld [hli], a
+	;ld hl, wPartyMon1Moves
+	;ld a, SPLASH
+	;ld [hli], a
 
 	; Fight against a level 20 Rhydon.
-	ld a, ZAPDOS
+	ld a, SANDYSHOCKS
 	ld [wCurOpponent], a
 
 	predef InitOpponent

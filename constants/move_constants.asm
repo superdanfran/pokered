@@ -230,7 +230,8 @@
 	const SHEER_COLD   ; f2
 	const ENERGY_BALL  ; f3
 	const SYNTHESIS    ; f4
- 	const STRUGGLE     ; f5
+	const MEMENTO	   ; f5
+ 	const STRUGGLE     ; f6
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff
