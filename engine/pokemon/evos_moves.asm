@@ -93,13 +93,14 @@ Evolution_PartyMonLoop: ; loop over party mons
 	jp c, Evolution_PartyMonLoop ; if so, go the next mon
 	jr .doEvolution
 .checkItemEvo
-	ld a, [hli]
-	; Bug: Wild encounters can cause stone evolutions without
-	; having any stones available. This was fixed in Yellow.
-	ld b, a ; evolution item
-	ld a, [wCurItem] ; same as [wCurPartySpecies]
-	cp b ; was the evolution item in this entry used?
-	jp nz, .nextEvoEntry1 ; if not, go to the next evolution entry
+    ld a, [wForceEvolution]
+    and a
+    ld a, [hli]
+    jp z, .nextEvoEntry1
+    ld b, a
+    ld a, [wEvoStoneItemID]
+    cp b
+    jp nz, .nextEvoEntry1
 .checkLevel
 	ld a, [hli] ; level requirement
 	ld b, a
