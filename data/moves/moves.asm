@@ -24,7 +24,7 @@ Moves:
 	move VICEGRIP,     NO_ADDITIONAL_EFFECT,        55, NORMAL,       100, 30
 	move GUILLOTINE,   OHKO_EFFECT,                  1, NORMAL,        30,  1
 	move RAZOR_WIND,   FLINCH_SIDE_EFFECT2,        120, NORMAL,       100,  5
-	move SWORDS_DANCE, ATTACK_UP2_EFFECT,            0, NORMAL,       100, 30
+	move SWORDS_DANCE, ATTACK_UP2_EFFECT,            0, NORMAL,       100,  2
 	move CUT,          NO_ADDITIONAL_EFFECT,        50, NORMAL,        95, 30
 	move GUST,         NO_ADDITIONAL_EFFECT,        40, FLYING,       100, 35
 	move WING_ATTACK,  NO_ADDITIONAL_EFFECT,        35, FLYING,       100, 35
@@ -107,7 +107,7 @@ Moves:
 	move PSYCHIC_M,    SPECIAL_DOWN_SIDE_EFFECT3,   90, PSYCHIC_TYPE, 100, 10
 	move HYPNOSIS,     SLEEP_EFFECT,                 0, PSYCHIC_TYPE,  70, 20
 	move MEDITATE,     ATTACK_UP1_EFFECT,            0, PSYCHIC_TYPE, 100, 40
-	move AGILITY,      SPEED_UP2_EFFECT,             0, PSYCHIC_TYPE, 100, 30
+	move AGILITY,      SPEED_UP2_EFFECT,             0, PSYCHIC_TYPE, 100,  1
 	move QUICK_ATTACK, NO_ADDITIONAL_EFFECT,        40, NORMAL,       100, 30
 	move RAGE,         RAGE_EFFECT,                 40, GHOST,	      100, 20
 	move TELEPORT,     SWITCH_AND_TELEPORT_EFFECT,   0, PSYCHIC_TYPE, 100, 20
@@ -143,7 +143,7 @@ Moves:
 	move SKULL_BASH,   RECOIL_EFFECT,              120, NORMAL,       100,  5
 	move SPIKE_CANNON, TWO_TO_FIVE_ATTACKS_EFFECT,  20, NORMAL,       100, 15
 	move CONSTRICT,    SPEED_DOWN_SIDE_EFFECT3,     10, NORMAL,       100, 35
-	move AMNESIA,      SPECIAL_UP2_EFFECT,           0, PSYCHIC_TYPE, 100, 20
+	move AMNESIA,      SPECIAL_UP2_EFFECT,           0, PSYCHIC_TYPE, 100,  2
 	move KINESIS,      ACCURACY_DOWN1_EFFECT,        0, PSYCHIC_TYPE,  80, 15
 	move SOFTBOILED,   HEAL_EFFECT,                  0, NORMAL,       100, 10
 	move HI_JUMP_KICK, JUMP_KICK_EFFECT,            85, FIGHTING,      90, 20
@@ -236,5 +236,7 @@ Moves:
 	move ENERGY_BALL,  SPECIAL_DOWN_SIDE_EFFECT3,   90, GRASS,        100, 10
 	move SYNTHESIS,    HEAL_EFFECT,                  0, GRASS,        100,  2
 	move MEMENTO,      EXPLODE_EFFECT,			   170, DARK,         100,  1
+	move MISTBURST,    EXPLODE_EFFECT,             150, FAIRY,        100,  1
+	move BUG_BITE,	   NO_ADDITIONAL_EFFECT,        60, BUG,          100, 20
 	move STRUGGLE,     RECOIL_EFFECT,               50, NORMAL,       100, 10
 	assert_table_length NUM_ATTACKS

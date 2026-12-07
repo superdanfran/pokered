@@ -231,13 +231,16 @@
 	const ENERGY_BALL  ; f3
 	const SYNTHESIS    ; f4
 	const MEMENTO	   ; f5
- 	const STRUGGLE     ; f6
+	const MISTBURST    ; f6
+	const BUG_BITE     ; f7
+ 	const STRUGGLE     ; f8
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff
 
-	; Moves do double duty as animation identifiers.
-
+	; Separate other battle animations
+	const_def
+	const NO_ANIM
 	const SHOWPIC_ANIM
 	const STATUS_AFFECTED_ANIM
 	const ANIM_A8
@@ -276,4 +279,4 @@ DEF CANNOT_MOVE EQU $ff
 	const ROCK_ANIM ; throw rock
 	const BAIT_ANIM ; throw bait
 
-DEF NUM_ATTACK_ANIMS EQU const_value - 1
+DEF NUM_ALTERNATIVE_ANIMS EQU const_value - 1

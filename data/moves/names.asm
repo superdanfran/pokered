@@ -225,5 +225,7 @@ MoveNames::
 	li "ENERGY BALL"
 	li "SYNTHESIS"
 	li "MEMENTO"
+	li "MISTBURST"
+	li "BUG BITE"
 	li "STRUGGLE"
 	assert_list_length NUM_ATTACKS

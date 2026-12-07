@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/charizard.pic", 0, 1 ; sprite dimensions
 	dw CharizardPicFront, CharizardPicBack
 
-	db FLAMETHROWER, SLASH, BODY_SLAM, EARTHQUAKE ; level 1 learnset
+	db FLARE_BLITZ, DRAGON_PULSE, BLAST_BURN, SOLARBEAM ; level 1 learnset
 	db GROWTH_MEDIUM_SLOW ; growth rate
 
 	; tm/hm learnset

@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/amuk.pic", 0, 1 ; sprite dimensions
 	dw MukAPicFront, MukAPicBack
 
-	db POUND, DISABLE, POISON_GAS, NO_MOVE ; level 1 learnset
+	db GUNK_SHOT, DARK_PULSE, TOXIC, MEMENTO ; level 1 learnset
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

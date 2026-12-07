@@ -225,8 +225,12 @@ AttackAnimationPointers:
 	dw EnergyBallAnim
 	dw SynthesisAnim
 	dw MementoAnim
+	dw MistBurstAnim
+	dw BugBiteAnim
 	dw StruggleAnim
 	assert_table_length NUM_ATTACKS
+AlternativeAnimationPointers:
+	table_width 2
 	dw ShowPicAnim
 	dw EnemyFlashAnim
 	dw PlayerFlashAnim
@@ -264,7 +268,7 @@ AttackAnimationPointers:
 	dw HidePicAnim
 	dw ThrowRockAnim
 	dw ThrowBaitAnim
-	assert_table_length NUM_ATTACK_ANIMS
+	assert_table_length NUM_ALTERNATIVE_ANIMS
 	dw ZigZagScreenAnim
 
 ; each animation is a list of subanimations
@@ -536,6 +540,7 @@ LeerAnim:
 	battle_anim NO_MOVE, SE_RESET_SCREEN_PALETTE
 	db -1 ; end
 
+BugBiteAnim:
 BiteAnim:
 	battle_anim BITE, SUBANIM_0_STAR_THRICE, 0, 8
 	db -1 ; end
@@ -1206,6 +1211,7 @@ CrabHammerAnim:
 	battle_anim NO_MOVE, SUBANIM_0_SLICE_BOTH_SIDES, 0, 6
 	db -1 ; end
 
+MistBurstAnim:
 MementoAnim:
 ExplosionAnim:
 	battle_anim EXPLOSION, SUBANIM_1_SELFDESTRUCT, 1, 3

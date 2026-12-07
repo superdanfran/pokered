@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/electivire.pic", 0, 1 ; sprite dimensions
 	dw ElectivirePicFront, ElectivirePicBack
 
-	db THUNDERBOLT, THUNDER_WAVE, FLAMETHROWER, NO_MOVE ; level 1 learnset
+	db THUNDERBOLT, THUNDER_WAVE, PSYCHIC_M, ICE_PUNCH ; level 1 learnset
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

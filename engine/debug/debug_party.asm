@@ -17,18 +17,24 @@ DebugNewGameParty: ; unreferenced except in _DEBUG
 	; "Tsunekazu Ishihara: Exeggutor is my favorite. That's because I was
 	; always using this character while I was debugging the program."
 	; From https://web.archive.org/web/20000607152840/http://pocket.ign.com/news/14973.html
-	db EXEGGUTOR, 90
-IF DEF(_DEBUG)
-	db MEW, 5
-ELSE
-	db MEW, 20
-ENDC
-	db JOLTEON, 56
-	db DUGTRIO, 56
-	db ARTICUNO, 57
-IF DEF(_DEBUG)
-	db PIKACHU, 5
-ENDC
+	;db EXEGGUTOR, 90
+	db SCIZOR, 100
+;IF DEF(_DEBUG)
+;	db MEW, 5
+;ELSE
+;	db MEW, 20
+;ENDC
+	db MUK, 100
+	db MACHAMP, 100
+	db CHARIZARD, 100
+	db SLOWBRO, 100
+	db ELECTIVIRE, 100
+	;db JOLTEON, 56
+	;db DUGTRIO, 56
+	;db ARTICUNO, 57
+;IF DEF(_DEBUG)
+;	db PIKACHU, 5
+;ENDC
 	db -1 ; end
 
 PrepareNewGameDebug: ; dummy except in _DEBUG
@@ -48,47 +54,47 @@ IF DEF(_DEBUG)
 	call SetDebugNewGameParty
 
 	; Exeggutor gets four HM moves.
-	ld hl, wPartyMon1Moves
-	ld a, FLY
-	ld [hli], a
-	ld a, CUT
-	ld [hli], a
-	ld a, SURF
-	ld [hli], a
-	ld a, STRENGTH
-	ld [hl], a
-	ld hl, wPartyMon1PP
-	ld a, 15
-	ld [hli], a
-	ld a, 30
-	ld [hli], a
-	ld a, 15
-	ld [hli], a
-	ld [hl], a
+	;ld hl, wPartyMon1Moves
+	;ld a, FLY
+	;ld [hli], a
+	;ld a, CUT
+	;ld [hli], a
+	;ld a, SURF
+	;ld [hli], a
+	;ld a, STRENGTH
+	;ld [hl], a
+	;ld hl, wPartyMon1PP
+	;ld a, 15
+	;ld [hli], a
+	;ld a, 30
+	;ld [hli], a
+	;ld a, 15
+	;ld [hli], a
+	;ld [hl], a
 
 	; Jolteon gets Thunderbolt.
-	ld hl, wPartyMon3Moves + 3
-	ld a, THUNDERBOLT
-	ld [hl], a
-	ld hl, wPartyMon3PP + 3
-	ld a, 15
-	ld [hl], a
+	;ld hl, wPartyMon3Moves + 3
+	;ld a, THUNDERBOLT
+	;ld [hl], a
+	;ld hl, wPartyMon3PP + 3
+	;ld a, 15
+	;ld [hl], a
 
 	; Articuno gets Fly.
-	ld hl, wPartyMon5Moves
-	ld a, FLY
-	ld [hl], a
-	ld hl, wPartyMon5PP
-	ld a, 15
-	ld [hl], a
+	;ld hl, wPartyMon5Moves
+	;ld a, FLY
+	;ld [hl], a
+	;ld hl, wPartyMon5PP
+	;ld a, 15
+	;ld [hl], a
 
 	; Pikachu gets Surf.
-	ld hl, wPartyMon6Moves + 2
-	ld a, SURF
-	ld [hl], a
-	ld hl, wPartyMon6PP + 2
-	ld a, 15
-	ld [hl], a
+	;ld hl, wPartyMon6Moves + 2
+	;ld a, SURF
+	;ld [hl], a
+	;ld hl, wPartyMon6PP + 2
+	;ld a, 15
+	;ld [hl], a
 
 	; Get some debug items.
 	ld hl, wNumBagItems

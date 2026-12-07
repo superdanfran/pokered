@@ -289,13 +289,13 @@ SlowbroEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 18, DISABLE
-	db 22, HEADBUTT
-	db 27, GROWL
-	db 33, WATER_GUN
-	db 37, WITHDRAW
-	db 44, AMNESIA
-	db 55, PSYCHIC_M
+	;db 18, DISABLE
+	;db 22, HEADBUTT
+	;db 27, GROWL
+	;db 33, WATER_GUN
+	;db 37, WITHDRAW
+	;db 44, AMNESIA
+	;db 55, PSYCHIC_M
 	db 0
 
 IvysaurEvosMoves:
@@ -1548,11 +1548,11 @@ MachampEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 20, SUBMISSION
-	db 25, SUBMISSION
-	db 36, SUBMISSION
-	db 44, SUBMISSION
-	db 52, DRAIN_PUNCH
+	;db 20, SUBMISSION
+	;db 25, SUBMISSION
+	;db 36, SUBMISSION
+	;db 44, SUBMISSION
+	;db 52, DRAIN_PUNCH
 	db 0
 
 SlowkingEvosMoves:
@@ -1642,12 +1642,12 @@ MukEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 30, POISON_GAS
-	db 33, MINIMIZE
-	db 37, SLUDGE
-	db 45, HARDEN
-	db 53, SCREECH
-	db 60, ACID_ARMOR
+	;db 30, POISON_GAS
+	;db 33, MINIMIZE
+	;db 37, SLUDGE
+	;db 45, HARDEN
+	;db 53, SCREECH
+	;db 60, ACID_ARMOR
 	db 0
 
 BlisseyEvosMoves:
@@ -2082,13 +2082,13 @@ CharizardEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 9, SLASH
-	db 15, SLASH
-	db 24, SLASH
-	db 55, FLAMETHROWER
-	db 69, FIRE_BLAST
-	db 70, SLASH
-	db 85, BLAST_BURN
+	;db 9, SLASH
+	;db 15, SLASH
+	;db 24, SLASH
+	;db 55, FLAMETHROWER
+	;db 69, FIRE_BLAST
+	;db 70, SLASH
+	;db 85, BLAST_BURN
 	db 0
 
 MissingNoB5EvosMoves:

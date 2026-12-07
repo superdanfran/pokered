@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/scizor.pic", 0, 1 ; sprite dimensions
 	dw ScizorPicFront, ScizorPicBack
 
-	db BULLET_PUNCH, X_SCISSOR, WINGBEAT, SWORDS_DANCE ; level 1 learnset
+	db BULLET_PUNCH, X_SCISSOR, WINGBEAT, SLASH ; level 1 learnset
 	db GROWTH_MEDIUM_FAST ; growth rate
 
 	; tm/hm learnset

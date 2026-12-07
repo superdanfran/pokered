@@ -10,7 +10,7 @@
 	INCBIN "gfx/pokemon/front/machamp.pic", 0, 1 ; sprite dimensions
 	dw MachampPicFront, MachampPicBack
 
-	db SUBMISSION, BODY_SLAM, ROCK_SLIDE, EARTHQUAKE ; level 1 learnset
+	db CROSS_CHOP, BULLET_PUNCH, ROCK_SLIDE, EARTHQUAKE ; level 1 learnset
 	db GROWTH_MEDIUM_SLOW ; growth rate
 
 	; tm/hm learnset
