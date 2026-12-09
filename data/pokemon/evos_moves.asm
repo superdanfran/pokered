@@ -207,12 +207,11 @@ RhydonEvosMoves:
 	db EVOLVE_LEVEL, 65, RHYPERIOR
 	db 0
 ; Learnset
-	db 30, STOMP
-	db 35, TAIL_WHIP
-	db 40, FURY_ATTACK
-	db 48, HORN_DRILL
-	db 55, LEER
-	db 64, TAKE_DOWN
+	db 43, CRUNCH
+	db 47, DOUBLE_EDGE
+	db 48, DRILL_RUN
+	db 52, ROCK_SLIDE
+	db 60, SMART_STRIKE
 	db 0
 
 KangaskhanEvosMoves:
@@ -271,9 +270,9 @@ VoltorbEvosMoves:
 	db 0
 ; Learnset
 	db 17, SONICBOOM
-	db 22, SELFDESTRUCT
-	db 29, LIGHT_SCREEN
-	db 36, SWIFT
+	db 22, SHOCK_WAVE
+	db 29, THUNDER_WAVE
+	db 36, THUNDERBOLT
 	db 43, EXPLOSION
 	db 0
 
@@ -405,10 +404,10 @@ RhyhornEvosMoves:
 	db EVOLVE_LEVEL, 42, RHYDON
 	db 0
 ; Learnset
-	db 30, STOMP
-	db 35, TAIL_WHIP
-	db 40, FURY_ATTACK
-	db 45, HORN_DRILL
+	db 22, STOMP
+	db 23, TAIL_WHIP
+	db 32, DRILL_RUN
+	db 40, HORN_DRILL
 	db 50, LEER
 	db 55, TAKE_DOWN
 	db 0
@@ -559,7 +558,8 @@ CrobatEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 0
+	db 51, CROSS_POISON
+	db 55, AERIAL_ACE
 
 KingdraEvosMoves:
 ; Evolutions
@@ -648,12 +648,12 @@ GravelerEvosMoves:
 	db EVOLVE_LEVEL, 42, GOLEM
 	db 0
 ; Learnset
-	db 11, EXPLOSION
-	db 16, EXPLOSION
-	db 21, EXPLOSION
-	db 29, EXPLOSION
-	db 36, EXPLOSION
-	db 43, EXPLOSION
+	db 11, ROCK_THROW
+	db 16, SEISMIC_TOSS
+	db 21, ROCK_TOMB
+	db 29, STOMP
+	db 36, ROCK_SLIDE
+	db 43, EARTHQUAKE
 	db 0
 
 ChanseyEvosMoves:
@@ -770,9 +770,9 @@ GolemEvosMoves:
 	db 11, DEFENSE_CURL
 	db 16, ROCK_THROW
 	db 21, SELFDESTRUCT
-	db 29, HARDEN
+	db 29, ROCK_SLIDE
 	db 36, EARTHQUAKE
-	db 43, EXPLOSION
+	db 50, EXPLOSION
 	db 0
 
 ElectivireEvosMoves:
@@ -830,10 +830,10 @@ KoffingEvosMoves:
 	db EVOLVE_LEVEL, 35, WEEZING
 	db 0
 ; Learnset
-	db 32, SLUDGE
-	db 37, SMOKESCREEN
-	db 40, SELFDESTRUCT
-	db 45, HAZE
+	db 26, SLUDGE
+	db 28, SMOKESCREEN
+	db 32, SELFDESTRUCT
+	db 38, SLUDGE_BOMB
 	db 48, EXPLOSION
 	db 0
 
@@ -1119,6 +1119,7 @@ RhyperiorEvosMoves:
 	db 0
 ; Learnset
 	db 0
+	db 80, ROCK_WRECKER
 
 RaichuAEvosMoves:
 ; Evolutions
@@ -1588,14 +1589,15 @@ HypnoEvosMoves:
 
 GolbatEvosMoves:
 ; Evolutions
-	db EVOLVE_LEVEL, 32, CROBAT
+	db EVOLVE_LEVEL, 50, CROBAT
 	db 0
 ; Learnset
 	db 10, CONFUSE_RAY
-	db 15, CONFUSE_RAY
-	db 21, CONFUSE_RAY
-	db 32, CONFUSE_RAY
-	db 60, HYPNOSIS
+	db 18, BITE
+	db 25, SLUDGE
+	db 30, RAZOR_WIND
+	db 32, WINGBEAT
+	db 38, HYPNOSIS
 	db 0
 
 MewtwoEvosMoves:
@@ -1690,7 +1692,7 @@ ElectrodeEvosMoves:
 	db 17, SONICBOOM
 	db 22, SELFDESTRUCT
 	db 29, LIGHT_SCREEN
-	db 40, SWIFT
+	db 40, THUNDERBOLT
 	db 50, EXPLOSION
 	db 0
 
@@ -1704,11 +1706,11 @@ WeezingEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 32, SLUDGE
+	db 40, SLUDGE_BOMB
 	db 39, SMOKESCREEN
 	db 43, SELFDESTRUCT
-	db 49, HAZE
-	db 53, EXPLOSION
+	db 49, MOONBLAST
+	db 53, MISTBURST
 	db 0
 
 PersianEvosMoves:
