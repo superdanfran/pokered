@@ -232,7 +232,7 @@ NidoranMEvosMoves:
 ; Learnset
 	db 8, DOUBLE_KICK
 	db 14, STOMP
-	db 21, DOUBLE_KICK
+	db 16, BITE
 	db 29, DOUBLE_KICK
 	db 36, DOUBLE_KICK
 	db 43, DOUBLE_KICK
@@ -280,9 +280,6 @@ NidokingEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 8, THUNDERBOLT
-	db 14, THUNDERBOLT
-	db 42, EARTHQUAKE
 	db 0
 
 SlowbroEvosMoves:
@@ -321,14 +318,15 @@ ExeggutorEvosMoves:
 
 LickitungEvosMoves:
 ; Evolutions
-	db EVOLVE_LEVEL, 50, LICKILICKY
+	db EVOLVE_LEVEL, 60, LICKILICKY
 	db 0
 ; Learnset
 	db 7, STOMP
-	db 15, DISABLE
-	db 23, DEFENSE_CURL
-	db 31, SLAM
+	db 15, DEFENSE_CURL
+	db 23, BODY_SLAM
+	db 31, DOUBLE_EDGE
 	db 39, SCREECH
+	db 50, SELFDESTRUCT
 	db 0
 
 ExeggcuteEvosMoves:
@@ -372,7 +370,7 @@ NidoranFEvosMoves:
 ; Learnset
 	db 8, DOUBLE_KICK
 	db 14, STOMP
-	db 21, DOUBLE_KICK
+	db 16, BITE
 	db 29, DOUBLE_KICK
 	db 36, DOUBLE_KICK
 	db 43, DOUBLE_KICK
@@ -382,9 +380,6 @@ NidoqueenEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
-	db 8, THUNDERBOLT
-	db 14, THUNDERBOLT
-	db 42, EARTHQUAKE
 	db 0
 
 CuboneEvosMoves:
@@ -546,12 +541,13 @@ TangelaEvosMoves:
 	db EVOLVE_ITEM, LEAF_STONE, 1, TANGROWTH
 	db 0
 ; Learnset
-	db 29, ABSORB
-	db 32, POISONPOWDER
-	db 36, STUN_SPORE
-	db 39, SLEEP_POWDER
-	db 45, SLAM
-	db 49, GROWTH
+	db 10, ABSORB
+	db 16, POISONPOWDER
+	db 18, STUN_SPORE
+	db 30, SLEEP_POWDER
+	db 32, WRAP
+	db 40, MEGA_DRAIN
+	db 70, GROWTH
 	db 0
 
 CrobatEvosMoves:
@@ -821,8 +817,8 @@ MagnetonEvosMoves:
 	db 25, THUNDERSHOCK
 	db 29, SUPERSONIC
 	db 38, THUNDER_WAVE
-	db 46, SWIFT
-	db 54, SCREECH
+	db 46, FLASH_CANNON
+	db 54, THUNDERBOLT
 	db 0
 
 KoffingEvosMoves:
@@ -970,7 +966,7 @@ DoduoEvosMoves:
 	db 20, GROWL
 	db 24, FURY_ATTACK
 	db 30, DRILL_PECK
-	db 36, RAGE
+	db 36, DRILL_RUN
 	db 40, TRI_ATTACK
 	db 44, AGILITY
 	db 0
@@ -1447,9 +1443,9 @@ DodrioEvosMoves:
 	db 20, GROWL
 	db 24, FURY_ATTACK
 	db 30, DRILL_PECK
-	db 39, RAGE
-	db 45, TRI_ATTACK
-	db 51, AGILITY
+	db 39, TRI_ATTACK
+	db 45, DRILL_RUN
+	db 51, DOUBLE_KICK
 	db 0
 
 PrimeapeEvosMoves:
@@ -1719,9 +1715,9 @@ PersianEvosMoves:
 ; Learnset
 	db 12, NIGHT_SLASH
 	db 17, NIGHT_SLASH
-	db 24, NIGHT_SLASH
+	db 33, SLASH
 	db 51, NIGHT_SLASH
-	db 63, HYPNOSIS
+	db 60, HYPNOSIS
 	db 0
 
 MarowakEvosMoves:
@@ -1946,11 +1942,11 @@ NidorinoEvosMoves:
 	db 0
 ; Learnset
 	db 8, DOUBLE_KICK
-	db 14, DIG
-	db 23, DOUBLE_KICK
-	db 32, DOUBLE_KICK
-	db 41, DOUBLE_KICK
-	db 50, DOUBLE_KICK
+	db 18, DIG
+	db 23, SLUDGE
+	db 32, HORN_ATTACK
+	db 41, TOXIC
+	db 50, EARTHQUAKE
 	db 0
 
 NidorinaEvosMoves:
@@ -1960,10 +1956,10 @@ NidorinaEvosMoves:
 ; Learnset
 	db 8, DOUBLE_KICK
 	db 14, DIG
-	db 23, DOUBLE_KICK
-	db 32, DOUBLE_KICK
-	db 41, DOUBLE_KICK
-	db 50, DOUBLE_KICK
+	db 23, CRUNCH
+	db 32, ICY_WIND
+	db 41, TOXIC
+	db 50, BLIZZARD
 	db 0
 
 GeodudeEvosMoves:
@@ -2012,10 +2008,10 @@ MagnemiteEvosMoves:
 	db 0
 ; Learnset
 	db 21, SONICBOOM
-	db 25, THUNDERSHOCK
-	db 29, SUPERSONIC
-	db 35, THUNDER_WAVE
-	db 41, SWIFT
+	db 25, SHOCK_WAVE
+	db 29, THUNDER_WAVE
+	db 35, FLASH_CANNON
+	db 41, THUNDERBOLT
 	db 47, SCREECH
 	db 0
 
