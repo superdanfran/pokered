@@ -233,7 +233,9 @@
 	const MEMENTO	   ; f5
 	const MISTBURST    ; f6
 	const BUG_BITE     ; f7
- 	const STRUGGLE     ; f8
+	const SUPERPOWER   ; f8
+	const IRON_BASH    ; f9
+ 	const STRUGGLE     ; fa
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff

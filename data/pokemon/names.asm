@@ -160,7 +160,7 @@ MonsterNames::
 	db "SEAKING@@@"
 	db "SANDY SHOX"
 	db "SIRFETCH'D"
-	db "MISSINGNO."
+	db "MELMETAL@@"
 	db "MISSINGNO."
 	db "PONYTA@@@@"
 	db "RAPIDASH@@"

@@ -97,7 +97,7 @@ MoveEffectPointerTable:
 	dw StatModifierDownEffect    ; EVASION_DOWN_SIDE_EFFECT_CERT
 	dw ConfusionSideEffect       ; CONFUSION_SIDE_EFFECT
 	dw TwoToFiveAttacksEffect    ; TWINEEDLE_EFFECT
-	dw NULL                      ; unused effect
+	dw TwoToFiveAttacksEffect    ; IRONBASH_EFFECT
 	dw SubstituteEffect          ; SUBSTITUTE_EFFECT
 	dw HyperBeamEffect           ; HYPER_BEAM_EFFECT
 	dw RageEffect                ; RAGE_EFFECT

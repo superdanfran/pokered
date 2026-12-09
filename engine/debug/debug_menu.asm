@@ -97,7 +97,7 @@ TestBattle: ; unreferenced except in _DEBUG
 	ld [hl], a
 
 	; Give the player a level 20 Rhydon.
-	ld a, LEAFEON
+	ld a, MELMETAL
 	ld [wCurPartySpecies], a
 	ld a, 50
 	ld [wCurEnemyLevel], a
@@ -113,7 +113,7 @@ TestBattle: ; unreferenced except in _DEBUG
 	;ld [hli], a
 
 	; Fight against a level 20 Rhydon.
-	ld a, SANDYSHOCKS
+	ld a, MEWTWO
 	ld [wCurOpponent], a
 
 	predef InitOpponent

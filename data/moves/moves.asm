@@ -238,5 +238,7 @@ Moves:
 	move MEMENTO,      EXPLODE_EFFECT,			   170, DARK,         100,  1
 	move MISTBURST,    EXPLODE_EFFECT,             150, FAIRY,        100,  1
 	move BUG_BITE,	   NO_ADDITIONAL_EFFECT,        60, BUG,          100, 20
+	move SUPERPOWER,   RECOIL_EFFECT,			   120, FIGHTING,     100,  5
+	move IRON_BASH,    IRONBASH_EFFECT,             60, STEEL,        100,  5
 	move STRUGGLE,     RECOIL_EFFECT,               50, NORMAL,       100, 10
 	assert_table_length NUM_ATTACKS

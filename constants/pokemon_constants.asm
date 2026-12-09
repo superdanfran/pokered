@@ -167,7 +167,7 @@
 	const SEAKING            ; $9E
 	const SANDYSHOCKS        ; $9F
 	const SIRFETCHD          ; $A0
-	const_skip               ; $A1
+	const MELMETAL           ; $A1
 	const_skip               ; $A2
 	const PONYTA             ; $A3
 	const RAPIDASH           ; $A4

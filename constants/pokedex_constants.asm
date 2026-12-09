@@ -184,6 +184,7 @@
 	const DEX_POLITOED   ; 178
 	const DEX_SCREAMTAIL ; 179
 	const DEX_SANDYSHOCKS ; 180
-	const DEX_SIRFETCHD   ; 181
+	const DEX_SIRFETCHD  ; 181
+	const DEX_MELMETAL   ; 182
 
 DEF NUM_POKEMON EQU const_value - 1

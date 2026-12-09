@@ -1535,6 +1535,16 @@ _SirfetchdDexEntry::
 	next "its leaf shield"
 	dex
 
+_MelmetalDexEntry::
+	text "A myth from over"
+	next "3,000 years ago"
+	next "depicted it as a"
+
+	page "giant with the"
+	next "ability to create"
+	next "iron from nothing"
+	dex
+
 _PonytaDexEntry::
 	text "Its hooves are 10"
 	next "times harder than"

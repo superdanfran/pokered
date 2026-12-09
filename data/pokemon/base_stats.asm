@@ -181,4 +181,5 @@ INCLUDE "data/pokemon/base_stats/politoed.asm"
 INCLUDE "data/pokemon/base_stats/screamtail.asm"
 INCLUDE "data/pokemon/base_stats/sandyshocks.asm"
 INCLUDE "data/pokemon/base_stats/sirfetchd.asm"
+INCLUDE "data/pokemon/base_stats/melmetal.asm"
 	assert_table_length NUM_POKEMON

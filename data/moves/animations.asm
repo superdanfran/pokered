@@ -227,6 +227,8 @@ AttackAnimationPointers:
 	dw MementoAnim
 	dw MistBurstAnim
 	dw BugBiteAnim
+	dw SuperpowerAnim
+	dw IronBashAnim
 	dw StruggleAnim
 	assert_table_length NUM_ATTACKS
 AlternativeAnimationPointers:
@@ -408,6 +410,7 @@ BindAnim:
 	battle_anim BIND, SUBANIM_0_BIND, 0, 4
 	db -1 ; end
 
+IronBashAnim:
 SlamAnim:
 	battle_anim SLAM, SUBANIM_0_STAR_THRICE, 0, 6
 	db -1 ; end
@@ -703,6 +706,7 @@ SeismicTossAnim:
 	battle_anim NO_MOVE, SE_SHAKE_SCREEN
 	db -1 ; end
 
+SuperpowerAnim:
 RockWreckerAnim:
 StrengthAnim:
 	battle_anim LEECH_SEED, SE_MOVE_MON_HORIZONTALLY

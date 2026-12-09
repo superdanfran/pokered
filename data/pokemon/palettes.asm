@@ -182,4 +182,5 @@ MonsterPalettes:
 	db PAL_PINKMON   ; SCREAMTAIL
 	db PAL_GRAYMON   ; SANDYSHOCKS
 	db PAL_BROWNMON  ; SIRFETCHD
+	db PAL_GRAYMON   ; MELMETAL
 	assert_table_length NUM_POKEMON + 1

@@ -160,7 +160,7 @@ PokedexEntryPointers:
 	dw SeakingDexEntry
 	dw SandyShocksDexEntry
 	dw SirfetchdDexEntry
-	dw MissingNoDexEntry
+	dw MelmetalDexEntry
 	dw MissingNoDexEntry
 	dw PonytaDexEntry
 	dw RapidashDexEntry
@@ -1315,6 +1315,13 @@ SirfetchdDexEntry:
 	db 2,7
 	dw 2580
 	text_far _SirfetchdDexEntry
+	text_end
+
+MelmetalDexEntry:
+	db "HEX NUT@"
+	db 8,2
+	dw 17640
+	text_far _MelmetalDexEntry
 	text_end
 
 PonytaDexEntry:

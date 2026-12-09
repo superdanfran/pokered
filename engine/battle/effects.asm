@@ -978,6 +978,8 @@ TwoToFiveAttacksEffect:
 	ld a, [hl]
 	cp TWINEEDLE_EFFECT
 	jr z, .twineedle
+	cp IRONBASH_EFFECT
+	jr z, .ironbash
 	cp ATTACK_TWICE_EFFECT
 	ld a, $2 ; number of hits it's always 2 for ATTACK_TWICE_EFFECT
 	jr z, .saveNumberOfHits
@@ -994,11 +996,18 @@ TwoToFiveAttacksEffect:
 	inc a
 .saveNumberOfHits
 	ld [de], a
+	xor a ; new to handle multi-hit moves better, from extreme yellow
 	ld [bc], a
 	ret
 .twineedle
 	ld a, POISON_SIDE_EFFECT1
 	ld [hl], a ; set Twineedle's effect to poison effect
+	ld a, $2
+	jr .saveNumberOfHits
+.ironbash
+	ld a, FLINCH_SIDE_EFFECT2
+	ld [hl], a ; set Iron Bash's effect to flinch effect
+	ld a, 2
 	jr .saveNumberOfHits
 
 FlinchSideEffect:

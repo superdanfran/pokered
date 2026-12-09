@@ -3294,12 +3294,41 @@ MirrorMoveCheck:
 	ld a, [hli]
 	ld b, [hl]
 	or b
+	; new, to display properly messages if we KO something with a multi-hit move
+	jr nz, .notKOed
+	ld a, [wPlayerMoveEffect]
+	cp TWO_TO_FIVE_ATTACKS_EFFECT
+	jr z, .concludeMultiHitMove
+	cp ATTACK_TWICE_EFFECT
+	jr z, .concludeMultiHitMove
+	cp TWINEEDLE_EFFECT
+	jr z, .concludeMultiHitMove
+	cp IRONBASH_EFFECT
+	jr z, .concludeMultiHitMove
+	ret
+.concludeMultiHitMove
+	ld a, [wPlayerNumHits]
+	inc a
+	ld [wPlayerNumHits], a
+	push bc
+	ld hl, MultiHitText
+	call PrintText
+	callfar DisplayEffectiveness ; new, added here to display effectiveness only once for multi-hit moves
+	pop bc
+	ret
+.notKOed
+; back to vanilla
 	ret z ; don't do anything else if the enemy fainted
 	call HandleBuildingRage
 
 	ld hl, wPlayerBattleStatus1
 	bit ATTACKING_MULTIPLE_TIMES, [hl]
 	jr z, .executeOtherEffects
+; new, to better handle multi-hit moves
+	ld a, [wPlayerNumHits]
+	inc a
+	ld [wPlayerNumHits], a
+; back to vanilla
 	ld a, [wPlayerNumAttacksLeft]
 	dec a
 	ld [wPlayerNumAttacksLeft], a
@@ -3308,8 +3337,8 @@ MirrorMoveCheck:
 	res ATTACKING_MULTIPLE_TIMES, [hl] ; clear attacking multiple times status when all attacks are over
 	ld hl, MultiHitText
 	call PrintText
-	xor a
-	ld [wPlayerNumHits], a
+;	xor a
+;	ld [wPlayerNumHits], a
 .executeOtherEffects
 	ld a, [wPlayerMoveEffect]
 	and a

@@ -227,5 +227,7 @@ MoveNames::
 	li "MEMENTO"
 	li "MISTBURST"
 	li "BUG BITE"
+	li "SUPERPOWER"
+	li "IRON BASH"
 	li "STRUGGLE"
 	assert_list_length NUM_ATTACKS

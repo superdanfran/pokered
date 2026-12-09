@@ -170,7 +170,7 @@ EvosMovesPointerTable:
 	dw SeakingEvosMoves
 	dw SandyShocksEvosMoves
 	dw SirfetchdEvosMoves
-	dw MissingNoA1EvosMoves
+	dw MelmetalEvosMoves
 	dw MissingNoA2EvosMoves
 	dw PonytaEvosMoves
 	dw RapidashEvosMoves
@@ -1878,7 +1878,7 @@ SirfetchdEvosMoves:
 ; Learnset
 	db 0
 
-MissingNoA1EvosMoves:
+MelmetalEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
