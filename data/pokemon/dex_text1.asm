@@ -1525,6 +1525,16 @@ _SandyShocksDexEntry::
 	next "else is known"
 	dex
 
+_SirfetchdDexEntry::
+	text "A FARFETCH'D that"
+	next "wields a huge leek"
+	next "evolves into this"
+
+	page "form. It guards"
+	next "attacks using"
+	next "its leaf shield"
+	dex
+
 _PonytaDexEntry::
 	text "Its hooves are 10"
 	next "times harder than"

@@ -159,7 +159,7 @@ MonsterNames::
 	db "GOLDEEN@@@"
 	db "SEAKING@@@"
 	db "SANDY SHOX"
-	db "MISSINGNO."
+	db "SIRFETCH'D"
 	db "MISSINGNO."
 	db "MISSINGNO."
 	db "PONYTA@@@@"

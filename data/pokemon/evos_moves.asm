@@ -169,7 +169,7 @@ EvosMovesPointerTable:
 	dw GoldeenEvosMoves
 	dw SeakingEvosMoves
 	dw SandyShocksEvosMoves
-	dw MissingNoA0EvosMoves
+	dw SirfetchdEvosMoves
 	dw MissingNoA1EvosMoves
 	dw MissingNoA2EvosMoves
 	dw PonytaEvosMoves
@@ -907,6 +907,7 @@ BellossomEvosMoves:
 
 FarfetchdEvosMoves:
 ; Evolutions
+	db EVOLVE_LEVEL, 60, SIRFETCHD
 	db 0
 ; Learnset
 	db 7, LEER
@@ -1871,7 +1872,7 @@ SandyShocksEvosMoves:
 ; Learnset
 	db 0
 
-MissingNoA0EvosMoves:
+SirfetchdEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset

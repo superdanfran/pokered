@@ -159,7 +159,7 @@ PokedexEntryPointers:
 	dw GoldeenDexEntry
 	dw SeakingDexEntry
 	dw SandyShocksDexEntry
-	dw MissingNoDexEntry
+	dw SirfetchdDexEntry
 	dw MissingNoDexEntry
 	dw MissingNoDexEntry
 	dw PonytaDexEntry
@@ -1308,6 +1308,13 @@ SandyShocksDexEntry:
 	db 7,7
 	dw 1320
 	text_far _SandyShocksDexEntry
+	text_end
+
+SirfetchdDexEntry:
+    db "WILD DUCK@"
+	db 2,7
+	dw 2580
+	text_far _SirfetchdDexEntry
 	text_end
 
 PonytaDexEntry:

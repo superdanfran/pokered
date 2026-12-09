@@ -852,7 +852,7 @@ HikerData:
 	def_trainer 6, TRAINERTYPE_MULTI_LEVELS
 	tr_mon 42, ONIX
 		tr_moves HEAD_SMASH, AGILITY, IRON_HEAD
-	tr_mon 40, FARFETCHD ;meant to be sirfetchd
+	tr_mon 40, SIRFETCHD
 		tr_moves CROSS_CHOP, WINGBEAT, SLASH, FOCUS_ENERGY
 	tr_mon 42, KABUTOPS
 		tr_moves X_SCISSOR, AERIAL_ACE, SCALD, ROCK_TOMB
@@ -2394,7 +2394,7 @@ CooltrainerFData:
 	def_trainer_class COOLTRAINER_F
 ; Celadon Gym
 	def_trainer 1, 52 ;Jules
-	tr_mon FARFETCHD ;meant to be sirfetchd
+	tr_mon SIRFETCHD
 		tr_moves SKY_ATTACK, HYPER_BEAM, SUBMISSION, SWORDS_DANCE
 	tr_mon ELECTRODE
 		tr_moves THUNDERBOLT, GIGA_DRAIN, EXPLOSION
@@ -2450,8 +2450,8 @@ BrunoData:
 		tr_moves HYDRO_CANNON, DIZZY_PUNCH, EARTHQUAKE, BLIZZARD
 	tr_mon 102, STEELIX
 		tr_moves IRON_HEAD, EARTHQUAKE, HEAD_SMASH, AGILITY
-	tr_mon 102, HITMONCHAN
-		tr_moves EARTHQUAKE, DRAIN_PUNCH, ROCK_SLIDE, BULLET_PUNCH
+	tr_mon 102, SIRFETCHD
+		tr_moves SKY_ATTACK, DRAIN_PUNCH, X_SCISSOR, SWORDS_DANCE
 	tr_mon 102, MUK
 		tr_moves MINIMIZE, RECOVER, SUCKER_PUNCH, GUNK_SHOT
 	tr_mon 102, MACHAMP

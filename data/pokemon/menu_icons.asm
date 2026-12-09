@@ -180,4 +180,5 @@ MonPartyData:
 	nybble ICON_MON       ; Politoed
 	nybble ICON_FAIRY     ; Scream Tail
 	nybble ICON_BALL      ; Sandy Shocks
+	nybble ICON_BIRD      ; Sirfetchd
 	end_nybble_array NUM_POKEMON
