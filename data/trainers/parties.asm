@@ -317,39 +317,51 @@ LassData:
 	end_trainer
 
 ; Route 8
-	def_trainer 13, 23
-	tr_mon NIDORAN_F
-	tr_mon NIDORINA
+	def_trainer 13, 44
+	tr_mon VILEPLUME
+		tr_moves GIGA_DRAIN, SLEEP_POWDER, SLUDGE_BOMB
+	tr_mon CLEFABLE
+		tr_moves THUNDER_WAVE, SEISMIC_TOSS, MOONLIGHT
 	end_trainer
 
-	def_trainer 14, 24
-	tr_mon MEOWTH
-	tr_mon MEOWTH
-	tr_mon MEOWTH
+	def_trainer 14, 46
+	tr_mon POLIWHIRL
+		tr_moves LOVELY_KISS, AMNESIA, SUBMISSION, BUBBLEBEAM
+	tr_mon VICTREEBEL
+		tr_moves TOXIC, INFESTATION, RAZOR_LEAF, SLUDGE_BOMB
 	end_trainer
 
-	def_trainer 15, 19
-	tr_mon PIDGEY
-	tr_mon RATTATA
-	tr_mon NIDORAN_M
-	tr_mon MEOWTH
-	tr_mon PIKACHU
+	def_trainer 15, 46
+	tr_mon PERSIAN
+		tr_moves HYPNOSIS, NIGHT_SLASH, SLASH
+	tr_mon WIGGLYTUFF
+		tr_moves SUBMISSION, PLAY_ROUGH, THUNDER_WAVE, BODY_SLAM
+	tr_mon PRIMEAPE
+		tr_moves SUBMISSION, DOUBLE_EDGE, SHADOW_PUNCH
 	end_trainer
 
-	def_trainer 16, 22
-	tr_mon CLEFAIRY
-	tr_mon CLEFAIRY
+	def_trainer 16, 46
+	tr_mon PIDGEOT
+		tr_moves RAZOR_WIND, WINGBEAT, EXTREMESPEED
+	tr_mon NIDOKING
+		tr_moves DRILL_RUN, CROSS_POISON, THUNDERBOLT, SMART_STRIKE
 	end_trainer
 
 ; Celadon Gym
-	def_trainer 17, 23
-	tr_mon BELLSPROUT
-	tr_mon WEEPINBELL
+	def_trainer 17, 50 ; Serena
+	tr_mon SANDSLASH
+		tr_moves X_SCISSOR, ROCK_SLIDE, EARTHQUAKE, SWORDS_DANCE
+	tr_mon NIDOKING
+		tr_moves DRILL_RUN, SLUDGE_BOMB, FLAMETHROWER, SHADOW_BALL
+	tr_mon TANGELA
+		tr_moves TOXIC, INFESTATION, GIGA_DRAIN, AMNESIA
 	end_trainer
 
-	def_trainer 18, 23
-	tr_mon ODDISH
-	tr_mon GLOOM
+	def_trainer 18, 52
+	tr_mon SCYTHER
+		tr_moves BUG_BITE, WINGBEAT, SLASH
+	tr_mon GLACEON
+		tr_moves ICE_SHARD, CHARM_VOICE, SHADOW_BALL, BODY_SLAM
 	end_trainer
 
 
@@ -540,9 +552,9 @@ JrTrainerFData:
 		tr_moves EARTHQUAKE, SHADOW_BALL, WILL_O_WISP, BODY_SLAM
 	end_trainer
 
-	def_trainer 8, 21
-	tr_mon PIDGEY
-	tr_mon PIDGEOTTO
+	def_trainer 8, 46
+	tr_mon VAPOREON
+		tr_moves ACID_ARMOR, DOUBLE_TEAM, SCALD
 	end_trainer
 
 ; Rock Tunnel B1F
@@ -561,9 +573,13 @@ JrTrainerFData:
 	end_trainer
 
 ; Celadon Gym
-	def_trainer 11, 24
-	tr_mon BULBASAUR
-	tr_mon IVYSAUR
+	def_trainer 11, 50
+	tr_mon VICTREEBEL
+		tr_moves LOVELY_KISS, SLUDGE_BOMB, RAZOR_LEAF, SUCKER_PUNCH
+	tr_mon OMASTAR
+		tr_moves ICE_BEAM, SCALD, ROCK_SLIDE
+	tr_mon BUTTERFREE
+		tr_moves SLEEP_POWDER, GIGA_DRAIN, PSYCHIC_M
 	end_trainer
 
 ; Route 13
@@ -661,9 +677,9 @@ PokemaniacData:
 		tr_moves GIGA_DRAIN, SUCKER_PUNCH, THUNDERBOLT, THUNDER_WAVE
 	end_trainer
 
-	def_trainer 2, 20
-	tr_mon CUBONE
-	tr_mon SLOWPOKE
+	def_trainer 2, 44
+	tr_mon SLOWBRO
+		tr_moves REST, SURF, DIG
 	end_trainer
 
 ; Rock Tunnel B1F
@@ -721,21 +737,31 @@ SuperNerdData:
 	end_trainer
 
 ; Route 8
-	def_trainer 3, 20
-	tr_mon VOLTORB
-	tr_mon KOFFING
-	tr_mon VOLTORB
-	tr_mon MAGNEMITE
-	end_trainer
-
-	def_trainer 4, 22
-	tr_mon GRIMER
+	def_trainer 3, 44
 	tr_mon MUK
-	tr_mon GRIMER
+		tr_moves SLUDGE_BOMB, HARDEN, RECOVER, TOXIC
+	tr_mon SLOWBRO
+		tr_moves BIDE, MIMIC, TOXIC
+	tr_mon MAGNETON
+		tr_moves THUNDERBOLT, THUNDER_WAVE, HYPER_BEAM
 	end_trainer
 
-	def_trainer 5, 26
-	tr_mon KOFFING
+	def_trainer 4, 46
+	tr_mon WEEZING
+		tr_moves MOONBLAST, TOXIC, SLUDGE_BOMB
+	tr_mon PORYGON
+		tr_moves TRI_ATTACK, THUNDER_WAVE, FLASH_CANNON, ICE_BEAM
+	tr_mon RAICHU
+		tr_moves THUNDERBOLT, SURF, THUNDER_WAVE, BODY_SLAM
+	end_trainer
+
+	def_trainer 5, 46
+	tr_mon MUK
+		tr_moves TOXIC, SUCKER_PUNCH, MEMENTO
+	tr_mon CLOYSTER
+		tr_moves CLAMP, ICY_WIND, EXPLOSION
+	tr_mon WEEZING
+		tr_moves SLUDGE_BOMB, MOONBLAST, MISTBURST
 	end_trainer
 
 ; Unused
@@ -833,14 +859,16 @@ HikerData:
 	end_trainer
 
 ; Route 10
-	def_trainer 7, 21
-	tr_mon GEODUDE
-	tr_mon ONIX
+	def_trainer 7, 44
+	tr_mon RHYDON
+		tr_moves DRILL_RUN, SMART_STRIKE, ROCK_TOMB
+	tr_mon MAROWAK
+		tr_moves SHADOW_BALL, EARTHQUAKE, ROCK_SLIDE
 	end_trainer
 
-	def_trainer 8, 19
-	tr_mon ONIX
-	tr_mon GRAVELER
+	def_trainer 8, 44
+	tr_mon STEELIX
+		tr_moves BODY_SLAM, FLASH_CANNON, EARTHQUAKE, ROCK_SLIDE
 	end_trainer
 
 ; Rock Tunnel B1F
@@ -1329,10 +1357,11 @@ GamblerData:
 	end_trainer
 
 ; Route 8
-	def_trainer 5, 22
-	tr_mon POLIWAG
-	tr_mon POLIWAG
-	tr_mon POLIWHIRL
+	def_trainer 5, 44
+	tr_mon ARBOK
+		tr_moves GLARE, FISSURE, ROCK_SLIDE, SLUDGE_BOMB
+	tr_mon RAPIDASH
+		tr_moves HORN_DRILL, FLAMETHROWER
 	end_trainer
 
 ; Unused
@@ -1343,29 +1372,46 @@ GamblerData:
 	end_trainer
 
 ; Route 8
-	def_trainer 7, 24
-	tr_mon GROWLITHE
-	tr_mon VULPIX
+	def_trainer 7, 46
+	tr_mon ONIX
+		tr_moves FISSURE, FLASH_CANNON, HEAD_SMASH, DRAGONBREATH
+	tr_mon PINSIR
+		tr_moves BODY_SLAM, X_SCISSOR, GUILLOTINE, AERIAL_ACE
+	tr_mon DEWGONG
+		tr_moves AGILITY, SHEER_COLD, ICE_BEAM, BUBBLEBEAM
+	tr_mon RAPIDASH
+		tr_moves HORN_DRILL, FLAMETHROWER
 	end_trainer
 
 
 BeautyData:
 	def_trainer_class BEAUTY
 ; Celadon Gym
-	def_trainer 1, 21
-	tr_mon ODDISH
-	tr_mon BELLSPROUT
-	tr_mon ODDISH
-	tr_mon BELLSPROUT
+	def_trainer 1, 50 ; Laura
+	tr_mon KADABRA
+		tr_moves KINESIS, REFLECT, SEISMIC_TOSS, RECOVER
+	tr_mon DODRIO
+		tr_moves DRILL_PECK, DRILL_RUN, SWORDS_DANCE
+	tr_mon VENUSAUR
+		tr_moves GIGA_DRAIN, SLEEP_POWDER, SUBSTITUTE, DOUBLE_TEAM
+	tr_mon VAPOREON
+		tr_moves ACID_ARMOR, REST, SCALD
 	end_trainer
 
-	def_trainer 2, 24
-	tr_mon BELLSPROUT
-	tr_mon BELLSPROUT
+	def_trainer 2, 50 ; Emily
+	tr_mon BEEDRILL
+		tr_moves X_SCISSOR, DRILL_RUN, DRILL_PECK, SWORDS_DANCE
+	tr_mon LAPRAS
+		tr_moves ICE_BEAM, SCALD, REST
 	end_trainer
 
-	def_trainer 3, 26
-	tr_mon EXEGGCUTE
+	def_trainer 3, 50 ; Joli
+	tr_mon PERSIAN
+		tr_moves HYPNOSIS, NIGHT_SLASH, THUNDER_WAVE, PLAY_ROUGH
+	tr_mon WIGGLYTUFF
+		tr_moves DRAIN_KISS, ICY_WIND, DRAIN_PUNCH, BODY_SLAM
+	tr_mon PARASECT
+		tr_moves SPORE, X_SCISSOR, GIGA_DRAIN
 	end_trainer
 
 ; Route 13
@@ -2347,10 +2393,11 @@ CooltrainerMData:
 CooltrainerFData:
 	def_trainer_class COOLTRAINER_F
 ; Celadon Gym
-	def_trainer 1, 24
-	tr_mon WEEPINBELL
-	tr_mon GLOOM
-	tr_mon IVYSAUR
+	def_trainer 1, 52 ;Jules
+	tr_mon FARFETCHD ;meant to be sirfetchd
+		tr_moves SKY_ATTACK, HYPER_BEAM, SUBMISSION, SWORDS_DANCE
+	tr_mon ELECTRODE
+		tr_moves THUNDERBOLT, GIGA_DRAIN, EXPLOSION
 	end_trainer
 
 ; Victory Road 3F
@@ -2472,9 +2519,9 @@ ErikaData:
 	def_trainer_class ERIKA
 	def_trainer 1, TRAINERTYPE_MULTI_LEVELS
 	tr_mon 54, BELLOSSOM
-		tr_moves SLEEP_POWDER, PETAL_DANCE
+		tr_moves SLEEP_POWDER, PETAL_DANCE, MOONLIGHT
 	tr_mon 54, CLEFABLE
-		tr_moves THUNDER_WAVE, BLIZZARD, MOONBLAST, SOFTBOILED
+		tr_moves THUNDER_WAVE, BLIZZARD, MOONBLAST, MOONLIGHT
 	tr_mon 54, VENUSAUR
 		tr_moves SLEEP_POWDER, GIGA_DRAIN, DOUBLE_TEAM, GUNK_SHOT
 	tr_mon 54, TANGROWTH
