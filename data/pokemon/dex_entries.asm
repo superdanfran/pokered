@@ -190,6 +190,8 @@ PokedexEntryPointers:
 	dw BellsproutDexEntry
 	dw WeepinbellDexEntry
 	dw VictreebelDexEntry
+	dw ToedscoolDexEntry
+	dw ToedscruelDexEntry
 	assert_table_length NUM_POKEMON_INDEXES
 
 ; string: species name
@@ -1490,3 +1492,17 @@ MissingNoDexEntry:
 	db 10 ; 1.0 m
 	dw 100 ; 10.0 kg
 	db "コメント　さくせいちゅう@" ; コメント作成中 (Comment to be written)
+
+ToedscoolDexEntry:
+    db "WOODEAR@"
+	db 2,11
+	dw 730
+	text_far _ToedscoolDexEntry
+	text_end
+
+ToedscruelDexEntry:
+    db "WOODEAR@"
+	db 6,3
+	dw 1280
+	text_far _ToedscruelDexEntry
+	text_end

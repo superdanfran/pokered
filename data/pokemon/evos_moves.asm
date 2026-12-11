@@ -200,6 +200,8 @@ EvosMovesPointerTable:
 	dw BellsproutEvosMoves
 	dw WeepinbellEvosMoves
 	dw VictreebelEvosMoves
+	dw ToedscoolEvosMoves
+	dw ToedscruelEvosMoves
 	assert_table_length NUM_POKEMON_INDEXES
 
 RhydonEvosMoves:
@@ -2186,6 +2188,19 @@ WeepinbellEvosMoves:
 	db 0
 
 VictreebelEvosMoves:
+; Evolutions
+	db 0
+; Learnset
+	db 0
+
+ToedscoolEvosMoves:
+; Evolutions
+	db EVOLVE_LEVEL, 30, TOEDSCRUEL
+	db 0
+; Learnset
+	db 0
+
+ToedscruelEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset

@@ -197,6 +197,8 @@
 	const BELLSPROUT         ; $BC
 	const WEEPINBELL         ; $BD
 	const VICTREEBEL         ; $BE
+	const TOEDSCOOL          ; $BF
+	const TOEDSCRUEL         ; $C0
 
 DEF NUM_POKEMON_INDEXES EQU const_value - 1
 

@@ -184,4 +184,6 @@ MonPartyData:
 	nybble ICON_BALL      ; Melmetal
 	nybble ICON_MON       ; Wiglett
 	nybble ICON_MON       ; Wugtrio
+	nybble ICON_GRASS     ; Toedscool
+	nybble ICON_GRASS     ; Toedscruel
 	end_nybble_array NUM_POKEMON

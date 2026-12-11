@@ -317,3 +317,23 @@ _PolitoedDexEntry::
 	next "voice that sounds"
 	next "like bellowing"
 	dex
+
+_ToedscoolDexEntry::
+	text "It scatters spores"
+	next "as it runs around."
+	next "The flaps that can"
+
+	page "fall from its body"
+	next "are chewy, and are"
+	next "used in recipes"
+	dex
+	
+_ToedscruelDexEntry::
+	text "Found in colonies"
+	next "in dark forests,"
+	next "coiling its many"
+
+	page "tentacles around"
+	next "prey and draining"
+	next "its nutrients"
+	dex
