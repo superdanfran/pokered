@@ -1358,26 +1358,15 @@ EnemySendOutFirstMon:
 	sub 4
 	ld [wWhichPokemon], a
 	jr .next3
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;AI trainer switching & sendout is handled in this block
 .next
-	ld b, $ff
-.next2
-	inc b
-	ld a, [wEnemyMonPartyPos]
-	cp b
-	jr z, .next2
-	ld hl, wEnemyMon1
-	ld a, b
-	ld [wWhichPokemon], a
-	push bc
-	ld bc, wEnemyMon2 - wEnemyMon1
-	call AddNTimes
-	pop bc
-	inc hl
-	ld a, [hli]
-	ld c, a
-	ld a, [hl]
-	or c
-	jr z, .next2
+	farcall AISelectWhichMonSendOut
+	push de
+	ld de, wWhichPokemon
+	farcall SetAISwitched ;joenote - flag the pokemon being sent out
+	pop de
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 .next3
 	ld a, [wWhichPokemon]
 	ld hl, wEnemyMon1Level
@@ -6242,7 +6231,21 @@ LoadEnemyMonData:
 	call AddNTimes
 	ld a, [hli]
 	ld b, [hl]
-	jr .storeDVs
+;lets see if it's been sent out before
+	push bc
+	ld c, a
+	
+	
+	push bc
+	push hl
+	farcall CheckAISentOut
+	pop hl
+	pop bc
+	
+	ld a, c
+	pop bc
+	jr nz, .storeDVs	;if bit for that pkmn position is already set, then store its DVs that were just loaded
+	;jr .storeDVs
 .randomDVs
 ; random DVs for wild mon
 	call BattleRandom
@@ -6299,6 +6302,29 @@ LoadEnemyMonData:
 	ld [wEnemyMonHP], a
 	ld a, [hli]
 	ld [wEnemyMonHP + 1], a
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;joenote - if this is a trainer battle and it's the first time the pkmn is sent out
+;		   then make sure it's current hp = it's max hp
+
+	ld a, [wIsInBattle]
+	cp $2 ; is it a trainer battle?
+	jr nz, .nottrainer3
+	
+	;has pkmn already been sent out?
+	push bc
+	push hl
+	callfar CheckAISentOut
+	pop hl
+	pop bc
+	jr nz, .nottrainer3
+	
+;set hp equal to max hp
+	ld a, [wEnemyMonMaxHP]
+	ld [wEnemyMonHP], a
+	ld a, [wEnemyMonMaxHP+1]
+	ld [wEnemyMonHP + 1], a
+.nottrainer3
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 	ld a, [wWhichPokemon]
 	ld [wEnemyMonPartyPos], a
 	inc hl
@@ -6410,6 +6436,17 @@ LoadEnemyMonData:
 	ld [hli], a
 	dec b
 	jr nz, .statModLoop
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;joenote - if this is a trainer battle, set the pkmn as being sent out and apply any burn/par stat changes
+	push af
+	ld a, [wIsInBattle]
+	cp $2 ; is it a trainer battle?
+	jr nz, .end_set_sendout
+	callfar SetAISentOut	;joenote - custom function
+	call ApplyBurnAndParalysisPenaltiesToEnemy
+.end_set_sendout
+	pop af
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 	ret
 
 ; calls BattleTransition to show the battle transition animation and initializes some battle variables

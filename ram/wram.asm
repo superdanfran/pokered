@@ -1,6 +1,16 @@
 SECTION "Audio RAM", WRAM0
 
-wUnusedMusicByte:: db
+wBattleAiIndex:: 
+;joenote - use this for battle ai bit settings and handling other battle flags
+;bit 0 - if set, ai should switch pokemon
+;bit 1 - if set, ai already acted by switching or using an item this turn
+;bit 2 - if set, ai can swith or use item but not use a move (only run ai routine 4)
+;bit 3 - used for AIGetTypeEffectiveness (0 = enemy move effectiveness | 1 = player move effectiveness)
+;bit 4 - if set, current move being handled is a static damaging move 
+;bit 5 - if set, current ai trainer has ai routine 4 assigned
+;bit 6 - if set, poison/burn damage algorithm is being called to handle leech seed
+;bit 7 - if set, force Counter to miss (for an opponent hurting itself or its jump kick missing)
+	ds 1
 
 wSoundID:: db
 
@@ -442,6 +452,10 @@ wAILayer2Encouragement:: db
 
 	ds 1
 
+;joenote - store the power of the enemy move used last turn for AI layer 3 use
+wAILastMovePower:: ;cdd6
+	ds 1
+
 ; current HP of player and enemy substitutes
 wPlayerSubstituteHP:: db
 wEnemySubstituteHP:: db
@@ -459,7 +473,6 @@ wLinkBattleRandomNumberListIndex:: db
 ; number of times remaining that AI action can occur
 wAICount:: db
 
-	ds 2
 
 wEnemyMoveListIndex:: db
 
@@ -607,6 +620,9 @@ wTradedEnemyMonOT:: ds NAME_LENGTH
 wTradedEnemyMonOTID:: dw
 
 NEXTU
+wAIPartyMonScores::
+
+	ds 8
 wTradingWhichPlayerMon:: db
 wTradingWhichEnemyMon:: db
 wNameOfPlayerMonToBeTraded:: ds NAME_LENGTH
@@ -1783,7 +1799,16 @@ wYBlockCoord:: db
 wXBlockCoord:: db
 
 wLastMap:: db
-wUnusedLastMapWidth:: db
+wSwitchAiPosition:: ; ;joenote - use this to track which ai pokemon have switched & shiny state
+	ds 1
+;bit 0: set if player mon shiny
+;bit 1: 1st pkmn (position 0)
+;bit 2: 2nd pkmn (position 1)
+;bit 3: 3rd pkmn (position 2)
+;bit 4: 4th pkmn (position 3)
+;bit 5: 5th pkmn (position 4)
+;bit 6: 6th pkmn (position 5)
+;bit 7: set if enemy mon shiny
 
 wCurMapHeader::
 wCurMapTileset:: db
@@ -2089,8 +2114,15 @@ wLastBlackoutMap:: db
 ; destination map (for certain types of special warps, not ordinary walking)
 wDestinationMap:: db
 
-; initialized to $ff, but nothing ever reads it
-wUnusedPlayerDataByte:: db
+wStatChangeTracker:: ;joenote - used as a backup address for a stat being raised/lowered via stat mods
+	;0 = none
+	;1 = attack
+	;2 = defense
+	;3 = speed
+	;4 = special
+	;5 = accuracy
+	;6 = evasion
+	ds 1
 
 ; used to store the tile in front of the boulder when trying to push a boulder
 ; also used to store the result of the collision check ($ff for a collision and $00 for no collision)

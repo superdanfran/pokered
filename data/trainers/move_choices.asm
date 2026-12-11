@@ -37,7 +37,7 @@ TrainerClassMoveChoiceModifications:
 	move_choices 1, 3    ; PROF_OAK
 	move_choices 1, 2    ; CHIEF
 	move_choices 1, 2    ; SCIENTIST
-	move_choices 1, 3    ; GIOVANNI
+	move_choices 1, 3, 4    ; GIOVANNI
 	move_choices 1       ; ROCKET
 	move_choices 1, 3    ; COOLTRAINER_M
 	move_choices 1, 3    ; COOLTRAINER_F
