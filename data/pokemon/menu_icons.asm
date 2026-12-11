@@ -182,4 +182,6 @@ MonPartyData:
 	nybble ICON_BALL      ; Sandy Shocks
 	nybble ICON_BIRD      ; Sirfetchd
 	nybble ICON_BALL      ; Melmetal
+	nybble ICON_MON       ; Wiglett
+	nybble ICON_MON       ; Wugtrio
 	end_nybble_array NUM_POKEMON

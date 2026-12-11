@@ -229,5 +229,6 @@ MoveNames::
 	li "BUG BITE"
 	li "SUPERPOWER"
 	li "IRON BASH"
+	li "TRIPLEDIVE"
 	li "STRUGGLE"
 	assert_list_length NUM_ATTACKS

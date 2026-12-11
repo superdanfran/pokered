@@ -230,6 +230,7 @@ MoveSoundTable:
 	db SFX_BATTLE_1E,          $00, $60 ; BUG_BITE
 	db SFX_BATTLE_29,          $1f, $20 ; SUPERPOWER
 	db SFX_SUPER_EFFECTIVE,    $20, $c0 ; IRON_BASH
+	db SFX_BATTLE_25,          $00, $10 ; TRIPLEDIVE
 	db SFX_BATTLE_0B,          $00, $80 ; STRUGGLE
 	assert_table_length NUM_ATTACKS
 	db SFX_BATTLE_0B,          $00, $80

@@ -1394,6 +1394,20 @@ MagnemiteDexEntry:
 	text_far _MagnemiteDexEntry
 	text_end
 
+WiglettDexEntry:
+	db "GARDEN EEL@"
+	db 3,11
+	dw 40
+	text_far _WiglettDexEntry
+	text_end
+	
+WugtrioDexEntry:
+	db "GARDEN EEL@"
+	db 3,11
+	dw 120
+	text_far _WugtrioDexEntry
+	text_end
+
 CharmanderDexEntry:
 	db "LIZARD@"
 	db 2,0

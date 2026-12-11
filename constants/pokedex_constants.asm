@@ -186,5 +186,7 @@
 	const DEX_SANDYSHOCKS ; 180
 	const DEX_SIRFETCHD  ; 181
 	const DEX_MELMETAL   ; 182
+	const DEX_WIGLETT    ; 183
+	const DEX_WUGTRIO    ; 184
 
 DEF NUM_POKEMON EQU const_value - 1

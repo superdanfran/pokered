@@ -229,6 +229,7 @@ AttackAnimationPointers:
 	dw BugBiteAnim
 	dw SuperpowerAnim
 	dw IronBashAnim
+	dw TripleDiveAnim
 	dw StruggleAnim
 	assert_table_length NUM_ATTACKS
 AlternativeAnimationPointers:
@@ -1066,6 +1067,7 @@ FireBlastAnim:
 	battle_anim NO_MOVE, SUBANIM_1_FLAME_COLUMN_2, 1, 6
 	db -1 ; end
 
+TripleDiveAnim:
 AquaJetAnim:
 WaterfallAnim:
 	battle_anim LEECH_SEED, SE_SLIDE_MON_DOWN

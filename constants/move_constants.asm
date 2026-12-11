@@ -235,7 +235,8 @@
 	const BUG_BITE     ; f7
 	const SUPERPOWER   ; f8
 	const IRON_BASH    ; f9
- 	const STRUGGLE     ; fa
+	const TRIPLEDIVE   ; fa
+ 	const STRUGGLE     ; fb
 DEF NUM_ATTACKS EQU const_value - 1
 
 DEF CANNOT_MOVE EQU $ff

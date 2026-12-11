@@ -980,6 +980,8 @@ TwoToFiveAttacksEffect:
 	jr z, .twineedle
 	cp IRONBASH_EFFECT
 	jr z, .ironbash
+	cp TRIPLEDIVE_EFFECT
+	jr z, .tripledive
 	cp ATTACK_TWICE_EFFECT
 	ld a, $2 ; number of hits it's always 2 for ATTACK_TWICE_EFFECT
 	jr z, .saveNumberOfHits
@@ -1008,6 +1010,9 @@ TwoToFiveAttacksEffect:
 	ld a, FLINCH_SIDE_EFFECT2
 	ld [hl], a ; set Iron Bash's effect to flinch effect
 	ld a, 2
+	jr .saveNumberOfHits
+.tripledive
+	ld a, $3 ; always 3 hits for TRIPLEDIVE_EFFECT
 	jr .saveNumberOfHits
 
 FlinchSideEffect:

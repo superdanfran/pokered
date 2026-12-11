@@ -183,8 +183,8 @@ EvosMovesPointerTable:
 	dw AerodactylEvosMoves
 	dw MissingNoACEvosMoves
 	dw MagnemiteEvosMoves
-	dw MissingNoAEEvosMoves
-	dw MissingNoAFEvosMoves
+	dw WiglettEvosMoves
+	dw WugtrioEvosMoves
 	dw CharmanderEvosMoves
 	dw SquirtleEvosMoves
 	dw CharmeleonEvosMoves
@@ -2016,16 +2016,22 @@ MagnemiteEvosMoves:
 	db 47, SCREECH
 	db 0
 
-MissingNoAEEvosMoves:
+WiglettEvosMoves:
 ; Evolutions
-	db 0
+	db EVOLVE_LEVEL, 26, WUGTRIO
 ; Learnset
+	db 11, AQUA_JET
+	db 20, SLAM
+	db 24, HEADBUTT
+	db 28, DIG
+	db 32, SUCKER_PUNCH
 	db 0
 
-MissingNoAFEvosMoves:
+WugtrioEvosMoves:
 ; Evolutions
 	db 0
 ; Learnset
+	db 49, TRIPLEDIVE
 	db 0
 
 CharmanderEvosMoves:
