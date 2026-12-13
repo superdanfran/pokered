@@ -92,9 +92,9 @@ YoungsterData:
 	end_trainer
 
 	def_trainer 11, 32
-	tr_mon, SANDSLASH
+	tr_mon SANDSLASH
 		tr_moves DRILL_RUN, ROCK_SLIDE, SLASH, SAND_ATTACK
-	tr_mon, VILEPLUME
+	tr_mon VILEPLUME
 		tr_moves MAGICAL_LEAF, SLUDGE_BOMB, STUN_SPORE
 	end_trainer
 

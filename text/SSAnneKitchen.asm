@@ -67,3 +67,27 @@ SSAnneKitchenCook7PrimeBeefSteakText::
 	para "But, have I enough"
 	line "fillets du beef?"
 	done
+
+_SSAnneKitchenHelpMeOutText::
+	text "Alors! Help me"
+	line "kid!"
+
+	para "This bird"
+	line "almost got"
+	cont "cooked!"
+
+	para "Take it from"
+	line "me!"
+	done
+
+_SSAnneKitchenNoText::
+	text "Merde! Then"
+	line "get outta"
+	cont "here!"
+	done
+
+_SSAnneKitchenThanksKidText::
+	text "You have"
+	line "saved a life"
+	cont "today, child."
+	done

@@ -11,6 +11,44 @@ SSAnneKitchen_TextPointers:
 	dw_const SSAnneKitchenCook5Text, TEXT_SSANNEKITCHEN_COOK5
 	dw_const SSAnneKitchenCook6Text, TEXT_SSANNEKITCHEN_COOK6
 	dw_const SSAnneKitchenCook7Text, TEXT_SSANNEKITCHEN_COOK7
+	dw_const SSAnneKitchenFarfetchdGiftText, TEXT_SSANNEKITCHEN_FARFETCHD
+
+SSAnneKitchenFarfetchdGiftText:
+	text_asm
+	CheckEvent EVENT_GIFT_FARFETCHD, 1
+	jp c, .AlreadyGiftedFarfetchd
+	ld hl, .HelpMeOutText
+	call PrintText
+	call YesNoChoice
+	ld a, [wCurrentMenuItem]
+	and a
+	jp nz, .choseNo
+	lb bc, FARFETCHD, 5
+	call GivePokemon
+	jr nc, .done
+	SetEvent EVENT_GIFT_FARFETCHD
+	jr .done
+.choseNo
+	ld hl, .NoText
+	jr .printText
+.AlreadyGiftedFarfetchd
+	ld hl, .ThanksKidText
+.printText
+	call PrintText
+.done
+	jp TextScriptEnd
+
+.HelpMeOutText
+	text_far _SSAnneKitchenHelpMeOutText
+	text_end
+
+.NoText
+	text_far _SSAnneKitchenNoText
+	text_end
+
+.ThanksKidText
+	text_far _SSAnneKitchenThanksKidText
+	text_end
 
 SSAnneKitchenCook1Text:
 	text_far _SSAnneKitchenCook1Text
