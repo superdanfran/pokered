@@ -112,6 +112,7 @@ DEF SHOW EQU $15
 	const HS_VIRIDIAN_FOREST_ITEM_1        ; 64 X
 	const HS_VIRIDIAN_FOREST_ITEM_2        ; 65 X
 	const HS_VIRIDIAN_FOREST_ITEM_3        ; 66 X
+	const HS_VIRIDIAN_FOREST_GREEN 		   ; new
 	const HS_MT_MOON_1F_ITEM_1             ; 67 X
 	const HS_MT_MOON_1F_ITEM_2             ; 68 X
 	const HS_MT_MOON_1F_ITEM_3             ; 69 X

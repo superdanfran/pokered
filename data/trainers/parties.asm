@@ -1101,11 +1101,11 @@ GreenData:
 	def_trainer_class GREEN
 ; Viridian Forest
 	def_trainer 1, TRAINERTYPE_MULTI_LEVELS
-	tr_mon 12, VULPIX_A
+	tr_mon 14, VULPIX_A
 		tr_moves ICE_SHARD, DRAIN_KISS, HYPNOSIS
-	tr_mon 12, KABUTO
+	tr_mon 14, KABUTO
 		tr_moves BUBBLEBEAM, ROCK_TOMB, MEGA_DRAIN
-	tr_mon 13, EEVEE
+	tr_mon 15, EEVEE
 		tr_moves HEADBUTT, SAND_ATTACK, QUICK_ATTACK
 	end_trainer
 

@@ -634,8 +634,10 @@ OaksLabRivalLeavesWithPokedexScript:
 	ld [wMissableObjectIndex], a
 	predef HideObject
 	SetEvent EVENT_1ST_ROUTE22_RIVAL_BATTLE
+	;SetEvent EVENT_VIRIDIAN_FOREST_GREEN_BATTLE
 	ResetEventReuseHL EVENT_2ND_ROUTE22_RIVAL_BATTLE
 	SetEventReuseHL EVENT_ROUTE22_RIVAL_WANTS_BATTLE
+	;SetEvent EVENT_VIRIDIAN_FOREST_GREEN_WANTS_BATTLE
 	ld a, HS_ROUTE_22_RIVAL_1
 	ld [wMissableObjectIndex], a
 	predef ShowObject

@@ -25,6 +25,8 @@ StartMenu_PortablePC:: ;
 	jr z, .cantUseItHere
 	cp ROUTE_25
 	jr z, .cantUseItHere
+	cp ROUTE_8
+	jr z, .cantUseItHere
 ; if none of the above cp is met, let's open the pc and do the things
 ; next piece is to preserve the map text pointers
     ld hl, wCurMapTextPtr

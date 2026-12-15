@@ -121,3 +121,33 @@ _ViridianForestLeavingSignText::
 	line "VIRIDIAN FOREST"
 	cont "PEWTER CITY AHEAD"
 	done
+
+_ViridianForestGreenBeforeBattleText::
+	text "Hey, that's a"
+	line "#DEX! Where'd"
+	cont "you get that?"
+
+	para "PROF.OAK gave"
+	line "it to you?"
+	cont "Why?"
+
+	para "You should give"
+	line "it to me. I'll"
+	cont "battle you for it."
+	done
+
+_ViridianForestGreenDefeatedText::
+	text "Can't blame"
+	line "me for trying!"
+	prompt
+
+_ViridianForestGreenAfterBattleText::
+	text "I guess I should"
+	line "go see the old"
+	cont "man myself!"
+	done
+
+_ViridianForestGreenVictoryText::
+	text "Hee-hee!"
+	line "Hand it over!"
+	done

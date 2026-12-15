@@ -26,6 +26,7 @@ PlayBattleMusic::
 	jr z, .Elite4Battle
 	cp OPP_RIVAL3
 	jr nz, .normalTrainerBattle
+	cp OPP_PROF_OAK
 	ld a, MUSIC_FINAL_BATTLE
 	jr .playSong
 .Elite4Battle
