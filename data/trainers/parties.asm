@@ -1109,6 +1109,20 @@ GreenData:
 		tr_moves HEADBUTT, SAND_ATTACK, QUICK_ATTACK
 	end_trainer
 
+; Vermillion City
+	def_trainer 2, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 36, NINETALES_A
+		tr_moves ICY_WIND, ICE_BEAM, MOONBLAST, HYPNOSIS
+	tr_mon 36, KABUTOPS
+		tr_moves WATERFALL, ROCK_SLIDE, EARTHQUAKE, MEGA_DRAIN
+	tr_mon 36, PINSIR
+		tr_moves X_SCISSOR, SLASH, VICEGRIP, GUILLOTINE
+	tr_mon 36, MACHOKE
+		tr_moves CROSS_CHOP, ROCK_TOMB, MACH_PUNCH, EARTHQUAKE
+	tr_mon 36, EEVEE
+		tr_moves HEADBUTT, QUICK_ATTACK, BITE, SAND_ATTACK
+	end_trainer
+
 FisherData:
 	def_trainer_class FISHER
 ; SS Anne 2F Rooms
@@ -2116,71 +2130,126 @@ RocketData:
 	end_trainer
 
 ; Rocket Hideout B1F
-	def_trainer 8, 21
-	tr_mon DROWZEE
-	tr_mon MACHOP
+	def_trainer 8, 50
+	tr_mon GOLBAT
+		tr_moves HYPNOSIS, LEECH_LIFE, SLUDGE_BOMB, WINGBEAT
+	tr_mon RHYDON
+		tr_moves DRILL_RUN, ROCK_SLIDE, EARTHQUAKE, BODY_SLAM
+	tr_mon GYARADOS
+		tr_moves CRUNCH, TWISTER, SCALD, FLAMETHROWER
+	tr_mon TANGROWTH
+		tr_moves TOXIC, INFESTATION, LEECH_SEED, GIGA_DRAIN
 	end_trainer
 
-	def_trainer 9, 21
-	tr_mon RATICATE
-	tr_mon RATICATE
+	def_trainer 9, 50
+	tr_mon GOLDUCK
+		tr_moves HYPNOSIS, AMNESIA, PSYCHIC_M, AQUA_JET
+	tr_mon STEELIX
+		tr_moves AGILITY, IRON_HEAD, EARTHQUAKE, HEAD_SMASH
+	tr_mon TENTACRUEL
+		tr_moves SCALD, GUNK_SHOT, GIGA_DRAIN, ICY_WIND
+	tr_mon ELECTRODE
+		tr_moves GIGA_DRAIN, THUNDERBOLT, SUCKER_PUNCH
 	end_trainer
 
-	def_trainer 10, 20
-	tr_mon GRIMER
-	tr_mon KOFFING
-	tr_mon KOFFING
+	def_trainer 10, 50
+	tr_mon LICKILICKY
+		tr_moves SELFDESTRUCT, EXPLOSION, THUNDER_WAVE, ICY_WIND
+	tr_mon HYPNO
+		tr_moves HYPNOSIS, THUNDER_WAVE, PSYCHIC_M, DRAIN_PUNCH
+	tr_mon PRIMEAPE
+		tr_moves CROSS_CHOP, FOCUS_ENERGY, MACH_PUNCH, SHADOW_CLAW
+	tr_mon MAGNETON
+		tr_moves THUNDERBOLT, THUNDER_WAVE, FLASH_CANNON, SELFDESTRUCT
 	end_trainer
 
-	def_trainer 11, 19
-	tr_mon RATTATA
-	tr_mon RATICATE
-	tr_mon RATICATE
-	tr_mon RATTATA
+	def_trainer 11, 52
+	tr_mon MAROWAK
+		tr_moves WILL_O_WISP, FLARE_BLITZ, EARTHQUAKE, ROCK_SLIDE
+	tr_mon ELECTABUZZ
+		tr_moves THUNDERPUNCH, FIRE_PUNCH, ICE_PUNCH, CROSS_CHOP
+	tr_mon PORYGON2
+		tr_moves ICY_WIND, FLASH, THUNDER_WAVE, SHOCK_WAVE
 	end_trainer
 
-	def_trainer 12, 22
-	tr_mon GRIMER
-	tr_mon KOFFING
+	def_trainer 12, TRAINERTYPE_MULTI_LEVELS
+	tr_mon 52, HAUNTER
+		tr_moves ICY_WIND, SUCKER_PUNCH, PSYCHIC_M, CONFUSE_RAY
+	tr_mon 50, DRAGONAIR
+		tr_moves DRAGON_PULSE, SHOCK_WAVE, THUNDER_WAVE, FLAMETHROWER
+	tr_mon 52, WEEZING
+		tr_moves SLUDGE_BOMB, MOONBLAST, MISTBURST
 	end_trainer
 
 ; Rocket Hideout B2F
-	def_trainer 13, 17
-	tr_mon ZUBAT
-	tr_mon KOFFING
-	tr_mon GRIMER
-	tr_mon ZUBAT
-	tr_mon RATICATE
+	def_trainer 13, 53
+	tr_mon KABUTOPS
+		tr_moves X_SCISSOR, AERIAL_ACE, SCALD, ROCK_TOMB
+	tr_mon GOLBAT
+		tr_moves CROSS_POISON, AERIAL_ACE, SHADOW_BALL, HYPNOSIS
+	tr_mon DUGTRIO
+		tr_moves EARTHQUAKE, ROCK_TOMB, AERIAL_ACE, SLUDGE_BOMB
+	tr_mon MAGNETON
+		tr_moves THUNDERBOLT, THUNDER_WAVE, EXPLOSION
 	end_trainer
 
 ; Rocket Hideout B3F
-	def_trainer 14, 20
-	tr_mon RATTATA
-	tr_mon RATICATE
-	tr_mon DROWZEE
+	def_trainer 14, 52
+	tr_mon GOLEM
+		tr_moves EXPLOSION, SELFDESTRUCT, SUPERPOWER, THUNDER_WAVE
+	tr_mon PARASECT
+		tr_moves X_SCISSOR, SWORDS_DANCE, GIGA_DRAIN, SPORE
+	tr_mon CLOYSTER
+		tr_moves ICE_SHARD, SURF, EXPLOSION, ICICLE_SPEAR
+	tr_mon MR_MIME
+		tr_moves MOONBLAST, PSYCHIC_M, THUNDER_WAVE, BARRIER
 	end_trainer
 
-	def_trainer 15, 21
-	tr_mon MACHOP
-	tr_mon MACHOP
+	def_trainer 15, 52
+	tr_mon ARBOK
+		tr_moves GLARE, TOXIC, FISSURE, WRAP
+	tr_mon SANDSLASH_A
+		tr_moves METAL_CLAW, ICE_SHARD, SWORDS_DANCE, ICY_WIND
+	tr_mon RAPIDASH
+		tr_moves PSYCHIC_M, FIRE_BLAST, MOONBLAST, STOMP
+	tr_mon TENTACRUEL
+		tr_moves SURF, ICY_WIND, WRAP, TOXIC
 	end_trainer
 
 ; Rocket Hideout B4F
-	def_trainer 16, 23
-	tr_mon SANDSHREW
-	tr_mon EKANS
-	tr_mon SANDSLASH
+	def_trainer 16, 53
+	tr_mon TOEDSCRUEL
+		tr_moves SPORE, GIGA_DRAIN, WRAP, EARTHQUAKE
+	tr_mon PORYGON2
+		tr_moves THUNDERBOLT, ICE_BEAM, THUNDER_WAVE, RECOVER
+	tr_mon SCYTHER
+		tr_moves X_SCISSOR, WINGBEAT, SWORDS_DANCE, QUICK_ATTACK
+	tr_mon WUGTRIO
+		tr_moves TRIPLEDIVE, DIG, AQUA_JET, ICE_BEAM
+	tr_mon MAGMAR
+		tr_moves FLAMETHROWER, THUNDERPUNCH, CONFUSE_RAY, WILL_O_WISP
 	end_trainer
 
-	def_trainer 17, 23
-	tr_mon EKANS
-	tr_mon SANDSHREW
-	tr_mon ARBOK
+	def_trainer 17, 53
+	tr_mon LAPRAS
+		tr_moves SCALD, ICY_WIND, REST
+	tr_mon RHYDON
+		tr_moves ROCK_SLIDE, EARTHQUAKE, BODY_SLAM
+	tr_mon KABUTOPS
+		tr_moves X_SCISSOR, AERIAL_ACE, SCALD, ROCK_SLIDE
+	tr_mon SCIZOR
+		tr_moves X_SCISSOR, WINGBEAT, BULLET_PUNCH, SLASH
 	end_trainer
 
-	def_trainer 18, 21
-	tr_mon KOFFING
-	tr_mon ZUBAT
+	def_trainer 18, 53
+	tr_mon FEAROW
+		tr_moves DRILL_PECK, DRILL_RUN, SWORDS_DANCE, HYPER_BEAM
+	tr_mon MAROWAK
+		tr_moves EARTHQUAKE, SHADOW_BALL, ROCK_SLIDE, WILL_O_WISP
+	tr_mon WEEZING
+		tr_moves MOONBLAST, SLUDGE_BOMB, MISTBURST, TOXIC
+	tr_mon TAUROS
+		tr_moves DOUBLE_EDGE, SUPERPOWER
 	end_trainer
 
 ; Pokémon Tower 7F
