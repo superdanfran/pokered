@@ -1047,12 +1047,13 @@ MeowthEvosMoves:
 
 KrabbyEvosMoves:
 ; Evolutions
-	db EVOLVE_LEVEL, 16, KINGLER
+	db EVOLVE_LEVEL, 26, KINGLER
 	db 0
 ; Learnset
 	db 16, METAL_CLAW
+	db 20, BUBBLEBEAM
 	db 25, GUILLOTINE
-	db 28, STOMP
+	db 26, STOMP
 	db 35, CRABHAMMER
 	db 40, HARDEN
 	db 0
@@ -1667,7 +1668,6 @@ KinglerEvosMoves:
 	db 20, VICEGRIP
 	db 25, GUILLOTINE
 	db 28, STOMP
-	db 32, CRABHAMMER
 	db 40, BODY_SLAM
 	db 0
 
@@ -1803,7 +1803,7 @@ BulbasaurEvosMoves:
 ; Learnset
 	db 7, VINE_WHIP
 	db 10, SLUDGE
-	db 15, MEGA_DRAIN
+	db 17, MEGA_DRAIN
 	db 22, MAGICAL_LEAF
 	db 30, SLEEP_POWDER
 	db 42, PETAL_DANCE

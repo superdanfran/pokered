@@ -65,17 +65,18 @@
 	const SPRITE_GREEN					 ; $3d
 	const SPRITE_BROCK 					 ; $3e
 	const SPRITE_MISTY					 ; $3f
+	const SPRITE_LT_SURGE				 ; $40
 DEF FIRST_STILL_SPRITE EQU const_value
-	const SPRITE_POKE_BALL               ; $40
-	const SPRITE_FOSSIL                  ; $41
-	const SPRITE_BOULDER                 ; $42
-	const SPRITE_PAPER                   ; $43
-	const SPRITE_POKEDEX                 ; $44
-	const SPRITE_CLIPBOARD               ; $45
-	const SPRITE_SNORLAX                 ; $46
-	const SPRITE_UNUSED_OLD_AMBER        ; $47
-	const SPRITE_OLD_AMBER               ; $48
-	const SPRITE_UNUSED_GAMBLER_ASLEEP_1 ; $49
-	const SPRITE_UNUSED_GAMBLER_ASLEEP_2 ; $4a
-	const SPRITE_GAMBLER_ASLEEP          ; $4b
+	const SPRITE_POKE_BALL               ; $41
+	const SPRITE_FOSSIL                  ; $42
+	const SPRITE_BOULDER                 ; $43
+	const SPRITE_PAPER                   ; $44
+	const SPRITE_POKEDEX                 ; $45
+	const SPRITE_CLIPBOARD               ; $46
+	const SPRITE_SNORLAX                 ; $47
+	const SPRITE_UNUSED_OLD_AMBER        ; $48
+	const SPRITE_OLD_AMBER               ; $49
+	const SPRITE_UNUSED_GAMBLER_ASLEEP_1 ; $4a
+	const SPRITE_UNUSED_GAMBLER_ASLEEP_2 ; $4b
+	const SPRITE_GAMBLER_ASLEEP          ; $4c
 DEF NUM_SPRITES EQU const_value - 1

@@ -70,6 +70,7 @@ SpriteSheetPointerTable:
 	overworld_sprite GreenSprite, 12			; SPRITE_GREEN
 	overworld_sprite BrockSprite, 12			; SPRITE_BROCK
 	overworld_sprite MistySprite, 12			; SPRITE_MISTY
+	overworld_sprite LtSurgeSprite, 12			; SPRITE_LT_SURGE
 	overworld_sprite PokeBallSprite, 4          ; SPRITE_POKE_BALL
 	overworld_sprite FossilSprite, 4            ; SPRITE_FOSSIL
 	overworld_sprite BoulderSprite, 4           ; SPRITE_BOULDER

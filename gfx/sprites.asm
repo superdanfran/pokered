@@ -77,3 +77,4 @@ SECTION "NPC Sprites 3", ROMX
 GreenSprite::            INCBIN "gfx/sprites/green.2bpp"
 BrockSprite::            INCBIN "gfx/sprites/brock.2bpp"
 MistySprite::            INCBIN "gfx/sprites/misty.2bpp"
+LtSurgeSprite::          INCBIN "gfx/sprites/lt_surge.2bpp"
