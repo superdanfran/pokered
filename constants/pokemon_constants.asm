@@ -199,6 +199,8 @@
 	const VICTREEBEL         ; $BE
 	const TOEDSCOOL          ; $BF
 	const TOEDSCRUEL         ; $C0
+	const PERRSERKER         ; $C1
+	const EXEGGUTOR_A        ; $C2
 
 DEF NUM_POKEMON_INDEXES EQU const_value - 1
 

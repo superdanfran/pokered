@@ -97,7 +97,7 @@ TestBattle: ; unreferenced except in _DEBUG
 	ld [hl], a
 
 	; Give the player a level 20 Rhydon.
-	ld a, WUGTRIO
+	ld a, PERRSERKER
 	ld [wCurPartySpecies], a
 	ld a, 50
 	ld [wCurEnemyLevel], a
@@ -113,7 +113,7 @@ TestBattle: ; unreferenced except in _DEBUG
 	;ld [hli], a
 
 	; Fight against a level 20 Rhydon.
-	ld a, TOEDSCRUEL
+	ld a, EXEGGUTOR_A
 	ld [wCurOpponent], a
 
 	predef InitOpponent

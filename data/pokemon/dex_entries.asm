@@ -192,6 +192,8 @@ PokedexEntryPointers:
 	dw VictreebelDexEntry
 	dw ToedscoolDexEntry
 	dw ToedscruelDexEntry
+	dw PerrserkerDexEntry
+	dw ExeggutorADexEntry
 	assert_table_length NUM_POKEMON_INDEXES
 
 ; string: species name
@@ -1505,4 +1507,18 @@ ToedscruelDexEntry:
 	db 6,3
 	dw 1280
 	text_far _ToedscruelDexEntry
+	text_end
+
+PerrserkerDexEntry:
+    db "VIKING@"
+	db 2,7
+	dw 620
+	text_far _PerrserkerDexEntry
+	text_end
+
+ExeggutorADexEntry:
+	db "COCONUT@"
+	db 35,9
+	dw 9160
+	text_far _ExeggutorADexEntry
 	text_end

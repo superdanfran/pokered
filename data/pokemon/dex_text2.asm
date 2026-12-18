@@ -337,3 +337,23 @@ _ToedscruelDexEntry::
 	next "prey and draining"
 	next "its nutrients"
 	dex
+
+_PerrserkerDexEntry::
+	text "A savage #MON"
+	next "with a body of"
+	next "iron. It uses its"
+
+	page "dagger-like claws"
+	next "to tear into"
+	next "foes in battle"
+	dex
+
+_ExeggutorADexEntry::
+	text "Strong sunlight"
+	next "awoke its hidden"
+	next "draconic powers."
+	
+	page "However, as a"
+	next "result, its PSI"
+	next "has weakened"
+	dex

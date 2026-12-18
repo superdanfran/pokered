@@ -192,4 +192,6 @@ MonsterNames::
 	db "VICTREEBEL"
 	db "TOEDSCOOL@"
 	db "TOEDSCRUEL"
+	db "PERRSERKER"
+	db "EXEGGUTOR@"
 	assert_table_length NUM_POKEMON_INDEXES

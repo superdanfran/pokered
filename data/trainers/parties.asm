@@ -483,9 +483,11 @@ JrTrainerMData:
 	end_trainer
 
 ; Route 12
-	def_trainer 9, 29
-	tr_mon NIDORAN_M
-	tr_mon NIDORINO
+	def_trainer 9, 53
+	tr_mon NIDOKING
+		tr_moves SLUDGE_BOMB, SURF, EARTHQUAKE, THUNDERBOLT
+	tr_mon SEAKING
+		tr_moves DRILL_RUN, HORN_DRILL, AGILITY, SMART_STRIKE
 	end_trainer
 
 
@@ -1140,26 +1142,40 @@ FisherData:
 	end_trainer
 
 ; Route 12
-	def_trainer 3, 22
-	tr_mon GOLDEEN
-	tr_mon POLIWAG
-	tr_mon GOLDEEN
+	def_trainer 3, 53
+	tr_mon DRAGONAIR
+		tr_moves THUNDER_WAVE, AGILITY, TWISTER, WRAP
+	tr_mon TENTACRUEL
+		tr_moves TOXIC, WRAP, ICY_WIND
 	end_trainer
 
-	def_trainer 4, 24
-	tr_mon TENTACOOL
-	tr_mon GOLDEEN
+	def_trainer 4, 53
+	tr_mon GOLDUCK
+		tr_moves HYPNOSIS, AMNESIA, SURF, PSYCHIC_M
+	tr_mon SLOWBRO
+		tr_moves THUNDER_WAVE, DIG, RECOVER, PSYCHIC_M ;recover should be slack off
+	tr_mon KABUTOPS
+		tr_moves X_SCISSOR, ROCK_SLIDE, SCALD, EARTHQUAKE
 	end_trainer
 
-	def_trainer 5, 27
-	tr_mon GOLDEEN
+	def_trainer 5, 53
+	tr_mon RAICHU
+		tr_moves SURF, THUNDERBOLT, PLAY_ROUGH, DRAIN_PUNCH
+	tr_mon CLOYSTER
+		tr_moves SURF, ICE_BEAM, CLAMP
+	tr_mon BLASTOISE
+		tr_moves SURF, EARTHQUAKE, ROCK_SLIDE, DRAGON_PULSE
 	end_trainer
 
-	def_trainer 6, 21
-	tr_mon POLIWAG
-	tr_mon SHELLDER
-	tr_mon GOLDEEN
-	tr_mon HORSEA
+	def_trainer 6, 53
+	tr_mon POLITOED
+		tr_moves HYPNOSIS, BODY_SLAM, SCALD, ICE_BEAM
+	tr_mon WUGTRIO
+		tr_moves TRIPLEDIVE, DIG, ICE_BEAM, SUCKER_PUNCH
+	tr_mon DEWGONG
+		tr_moves ICE_BEAM, SURF, BODY_SLAM, REST
+	tr_mon KINGDRA
+		tr_moves DRAGON_PULSE, SCALD, FLASH_CANNON, ICY_WIND
 	end_trainer
 
 ; Route 21
@@ -1190,9 +1206,11 @@ FisherData:
 	end_trainer
 
 ; Route 12
-	def_trainer 11, 24
-	tr_mon MAGIKARP
-	tr_mon MAGIKARP
+	def_trainer 11, 53
+	tr_mon GYARADOS
+		tr_moves EARTHQUAKE, DRAGON_PULSE, DARK_PULSE, SCALD
+	tr_mon SEAKING
+		tr_moves DRILL_RUN, HORN_DRILL, AGILITY, SMART_STRIKE
 	end_trainer
 
 
@@ -1539,9 +1557,13 @@ RockerData:
 	end_trainer
 
 ; Route 12
-	def_trainer 2, 29
-	tr_mon VOLTORB
-	tr_mon ELECTRODE
+	def_trainer 2, 53
+	tr_mon PERRSERKER
+		tr_moves IRON_HEAD, SHADOW_BALL, GUNK_SHOT, X_SCISSOR
+	tr_mon ELECTABUZZ
+		tr_moves THUNDERPUNCH, ICE_PUNCH, FIRE_PUNCH, SUCKER_PUNCH
+	tr_mon VICTREEBEL
+		tr_moves SLEEP_POWDER, LEECH_LIFE, GIGA_DRAIN, CROSS_POISON
 	end_trainer
 
 
@@ -2253,22 +2275,33 @@ RocketData:
 	end_trainer
 
 ; Pokémon Tower 7F
-	def_trainer 19, 25
-	tr_mon ZUBAT
-	tr_mon ZUBAT
-	tr_mon GOLBAT
+	def_trainer 19, 55
+	tr_mon HYPNO
+		tr_moves HYPNOSIS, SHADOW_BALL, PSYCHIC_M, DRAIN_PUNCH
+	tr_mon PINSIR
+		tr_moves X_SCISSOR, SUPERPOWER, EARTHQUAKE, AERIAL_ACE
+	tr_mon PORYGON2
+		tr_moves THUNDERBOLT, ICE_BEAM, TRI_ATTACK, THUNDER_WAVE
 	end_trainer
 
-	def_trainer 20, 26
-	tr_mon KOFFING
-	tr_mon DROWZEE
+	def_trainer 20, 55
+	tr_mon WEEZING
+		tr_moves MEMENTO, MISTBURST, SHADOW_BALL, TOXIC
+	tr_mon DUGTRIO
+		tr_moves EARTHQUAKE, ROCK_SLIDE, FISSURE
+	tr_mon ELECTABUZZ
+		tr_moves THUNDERPUNCH, SHADOW_PUNCH, THUNDER_WAVE
 	end_trainer
 
-	def_trainer 21, 23
-	tr_mon ZUBAT
-	tr_mon RATTATA
-	tr_mon RATICATE
-	tr_mon ZUBAT
+	def_trainer 21, 55
+	tr_mon CROBAT
+		tr_moves HYPNOSIS, SLUDGE_BOMB, RAZOR_WIND
+	tr_mon STEELIX
+		tr_moves EARTHQUAKE, HEAD_SMASH, IRON_HEAD
+	tr_mon FEAROW
+		tr_moves DRILL_PECK, DRILL_RUN, RAZOR_WIND, SUCKER_PUNCH
+	tr_mon RAPIDASH
+		tr_moves PLAY_ROUGH, FIRE_BLAST, DRILL_RUN, SOLARBEAM
 	end_trainer
 
 ; Unused
@@ -2615,8 +2648,8 @@ KogaData:
 		tr_moves LOVELY_KISS, EARTHQUAKE, GUNK_SHOT, BLIZZARD
 	tr_mon 66, GENGAR
 		tr_moves HYPNOSIS, PSYCHIC_M, GIGA_DRAIN, EXPLOSION
-	tr_mon 66, TENTACRUEL
-		tr_moves HYDRO_PUMP, BLIZZARD, WRAP, TOXIC
+	tr_mon 66, SLOWKING
+		tr_moves PSYCHIC_M, SURF, GUNK_SHOT, FLAMETHROWER
 	end_trainer
 
 
@@ -2917,12 +2950,22 @@ ChannelerData:
 	end_trainer
 
 ; Pokémon Tower 3F
-	def_trainer 5, 23
-	tr_mon GASTLY
+	def_trainer 5, 52
+	tr_mon GOLBAT
+		tr_moves HYPNOSIS, FEINT_ATTACK, GIGA_DRAIN, LEECH_LIFE
+	tr_mon MAROWAK
+		tr_moves SHADOW_BALL, WILL_O_WISP, EARTHQUAKE, ROCK_SLIDE
+	tr_mon PARASECT
+		tr_moves SPORE, LEECH_LIFE, GIGA_DRAIN, SWORDS_DANCE
 	end_trainer
 
-	def_trainer 6, 24
-	tr_mon GASTLY
+	def_trainer 6, 52
+	tr_mon NINETALES
+		tr_moves HYPNOSIS, WILL_O_WISP, DARK_PULSE, FLAMETHROWER
+	tr_mon GYARADOS
+		tr_moves DARK_PULSE, ICY_WIND, FLAMETHROWER, THUNDER_WAVE
+	tr_mon LEAFEON
+		tr_moves SHADOW_BALL, FLASH, BODY_SLAM, MAGICAL_LEAF
 	end_trainer
 
 ; Unused
@@ -2931,18 +2974,32 @@ ChannelerData:
 	end_trainer
 
 ; Pokémon Tower 3F
-	def_trainer 8, 22
-	tr_mon GASTLY
+	def_trainer 8, 52
+	tr_mon HAUNTER
+		tr_moves SUCKER_PUNCH, THUNDERPUNCH, FIRE_PUNCH, ICE_PUNCH
+	tr_mon PRIMEAPE
+		tr_moves SHADOW_PUNCH, GUNK_SHOT, DRAIN_PUNCH, EARTHQUAKE
+	tr_mon RATICATE
+		tr_moves SUCKER_PUNCH, HYPER_BEAM, SLUDGE_BOMB
 	end_trainer
 
 ; Pokémon Tower 4F
-	def_trainer 9, 24
-	tr_mon GASTLY
+	def_trainer 9, 52
+	tr_mon PERSIAN
+		tr_moves HYPNOSIS, SHADOW_BALL, DARK_PULSE, PLAY_ROUGH
+	tr_mon VENOMOTH
+		tr_moves PSYCHIC_M, GIGA_DRAIN, SLUDGE_BOMB, TOXIC
+	tr_mon LICKITUNG
+		tr_moves BODY_SLAM, SHADOW_BALL, FLAMETHROWER, ROCK_SLIDE
 	end_trainer
 
-	def_trainer 10, 23
-	tr_mon GASTLY
-	tr_mon GASTLY
+	def_trainer 10, 52
+	tr_mon MAGMAR
+		tr_moves HYPNOSIS, CONFUSE_RAY, FEINT_ATTACK, FLAMETHROWER
+	tr_mon MAGNETON
+		tr_moves THUNDERBOLT, FLASH_CANNON, THUNDER_WAVE, BODY_SLAM
+	tr_mon GOLBAT
+		tr_moves GIGA_DRAIN, LEECH_LIFE, SHADOW_BALL, WINGBEAT
 	end_trainer
 
 ; Unused
@@ -2951,8 +3008,13 @@ ChannelerData:
 	end_trainer
 
 ; Pokémon Tower 4F
-	def_trainer 12, 22
-	tr_mon GASTLY
+	def_trainer 12, 52
+	tr_mon BUTTERFREE
+		tr_moves HYPNOSIS, GIGA_DRAIN, PSYCHIC_M, SHADOW_BALL
+	tr_mon SEAKING
+		tr_moves AGILITY, WATERFALL, HORN_DRILL
+	tr_mon MAROWAK
+		tr_moves EARTHQUAKE, ROCK_SLIDE, SHADOW_BALL, AERIAL_ACE
 	end_trainer
 
 ; Unused
@@ -2961,8 +3023,11 @@ ChannelerData:
 	end_trainer
 
 ; Pokémon Tower 5F
-	def_trainer 14, 23
-	tr_mon HAUNTER
+	def_trainer 14, 53
+	tr_mon TENTACRUEL
+		tr_moves TOXIC, SCALD, WRAP
+	tr_mon KANGASKHAN
+		tr_moves BODY_SLAM, SHADOW_BALL, DRAIN_PUNCH
 	end_trainer
 
 ; Unused
@@ -2971,31 +3036,55 @@ ChannelerData:
 	end_trainer
 
 ; Pokémon Tower 5F
-	def_trainer 16, 22
-	tr_mon GASTLY
+	def_trainer 16, 53
+	tr_mon WIGGLYTUFF
+		tr_moves SHADOW_BALL, PLAY_ROUGH, BODY_SLAM, MISTBURST
+	tr_mon MUK
+		tr_moves SUCKER_PUNCH, SHADOW_BALL, SLUDGE_BOMB, DRAIN_PUNCH
+	tr_mon FEAROW
+		tr_moves DRILL_PECK, FEINT_ATTACK, RAZOR_WIND
 	end_trainer
 
-	def_trainer 17, 24
-	tr_mon GASTLY
+	def_trainer 17, 53
+	tr_mon MR_MIME
+		tr_moves SHADOW_BALL, ICY_WIND, SHOCK_WAVE, PLAY_ROUGH
+	tr_mon PRIMEAPE
+		tr_moves SHADOW_PUNCH, GUNK_SHOT, CROSS_CHOP
+	tr_mon CLOYSTER
+		tr_moves ICICLE_SPEAR, SCALD, SMART_STRIKE, DRILL_RUN
 	end_trainer
 
-	def_trainer 18, 22
-	tr_mon HAUNTER
+	def_trainer 18, 53
+	tr_mon ESPEON
+		tr_moves SHADOW_BALL, THUNDER_WAVE, FLASH, PSYCHIC_M
 	end_trainer
 
 ; Pokémon Tower 6F
-	def_trainer 19, 22
-	tr_mon GASTLY
-	tr_mon GASTLY
-	tr_mon GASTLY
+	def_trainer 19, 53
+	tr_mon GENGAR
+		tr_moves FEINT_ATTACK, WILL_O_WISP, SHADOW_CLAW, ICY_WIND
+	tr_mon GYARADOS
+		tr_moves CRUNCH, IRON_HEAD, WATERFALL, TWISTER
+	tr_mon ARCANINE
+		tr_moves CRUNCH, SMART_STRIKE, PLAY_ROUGH, SOLARBEAM
 	end_trainer
 
-	def_trainer 20, 24
-	tr_mon GASTLY
+	def_trainer 20, 53
+	tr_mon CHARIZARD
+		tr_moves SHADOW_CLAW, METAL_CLAW, CRUNCH, SOLARBEAM
+	tr_mon SLOWBRO
+		tr_moves SHADOW_BALL, FLAMETHROWER, SLUDGE_BOMB, REST
+	tr_mon VICTREEBEL
+		tr_moves SUCKER_PUNCH, GIGA_DRAIN, LOVELY_KISS, INFESTATION
 	end_trainer
 
-	def_trainer 21, 24
-	tr_mon GASTLY
+	def_trainer 21, 53
+	tr_mon NINETALES
+		tr_moves WILL_O_WISP, FLAMETHROWER, DARK_PULSE, CHARM_VOICE,
+	tr_mon ANNIHILAPE
+		tr_moves SHADOW_PUNCH, BODY_SLAM, SEISMIC_TOSS, CROSS_CHOP
+	tr_mon NIDOQUEEN
+		tr_moves CRUNCH, EARTHQUAKE, SLUDGE_BOMB, THUNDERBOLT
 	end_trainer
 
 ; Saffron Gym
@@ -3038,7 +3127,7 @@ LanceData:
 	def_trainer 1, TRAINERTYPE_MULTI_LEVELS
 	tr_mon 104, AERODACTYL
 		tr_moves ROCK_SLIDE, EARTHQUAKE, SKY_ATTACK, HYPER_BEAM
-	tr_mon 104, EXEGGUTOR
+	tr_mon 104, EXEGGUTOR_A
 		tr_moves SOLARBEAM, DRACO_METEOR, HYPER_BEAM, LEECH_SEED
 	tr_mon 104, CHARIZARD
 		tr_moves BLAST_BURN, DRACO_METEOR, SOLARBEAM, HYPER_BEAM

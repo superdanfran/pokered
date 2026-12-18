@@ -198,4 +198,6 @@ CryData::
 	mon_cry SFX_CRY_25, $66, $CC ; Victreebel
 	mon_cry SFX_CRY_1A, $00, $80 ; Toedscool
 	mon_cry SFX_CRY_1A, $EE, $FF ; Toedscruel
+	mon_cry SFX_CRY_19, $99, $FF ; Perrserker
+	mon_cry SFX_CRY_0D, $00, $80 ; Exeggutor_A
 	assert_table_length NUM_POKEMON_INDEXES

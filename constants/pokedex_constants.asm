@@ -190,5 +190,7 @@
 	const DEX_WUGTRIO    ; 184
 	const DEX_TOEDSCOOL  ; 185
 	const DEX_TOEDSCRUEL ; 186
+	const DEX_PERRSERKER ; 187
+	const DEX_EXEGGUTOR_A ; 188
 
 DEF NUM_POKEMON EQU const_value - 1
