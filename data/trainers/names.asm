@@ -15,7 +15,7 @@ TrainerNames::
 	li "GREEN"
 	li "FISHERMAN"
 	li "SWIMMER"
-	li "CUE BALL"
+	li "SKINHEAD"
 	li "GAMBLER"
 	li "BEAUTY"
 	li "PSYCHIC"

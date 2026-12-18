@@ -585,30 +585,38 @@ JrTrainerFData:
 	end_trainer
 
 ; Route 13
-	def_trainer 12, 24
-	tr_mon PIDGEY
-	tr_mon MEOWTH
-	tr_mon RATTATA
-	tr_mon PIKACHU
-	tr_mon MEOWTH
+	def_trainer 12, 54
+	tr_mon BELLOSSOM
+		tr_moves MOONBLAST, GIGA_DRAIN, SLEEP_POWDER, MOONLIGHT
+	tr_mon CLEFABLE
+		tr_moves MOONBLAST, MOONLIGHT, MAGICAL_LEAF, ICY_WIND
+	tr_mon JOLTEON
+		tr_moves THUNDERBOLT, THUNDER_WAVE, BODY_SLAM, CHARM_VOICE
 	end_trainer
 
-	def_trainer 13, 30
-	tr_mon POLIWAG
-	tr_mon POLIWAG
+	def_trainer 13, 54
+	tr_mon VENOMOTH
+		tr_moves TOXIC, PSYCHIC_M, INFESTATION, GIGA_DRAIN
+	tr_mon OMASTAR
+		tr_moves ICE_BEAM, SCALD, ROCK_SLIDE, CRUNCH
+	tr_mon RAPIDASH
+		tr_moves FLAMETHROWER, DRILL_RUN, DRILL_PECK, SMART_STRIKE
 	end_trainer
 
-	def_trainer 14, 27
-	tr_mon PIDGEY
-	tr_mon MEOWTH
-	tr_mon PIDGEY
-	tr_mon PIDGEOTTO
+	def_trainer 14, 100
+	tr_mon POLIWAG
+		tr_moves SPLASH
+	tr_mon POLIWAG
+		tr_moves SPLASH
 	end_trainer
 
-	def_trainer 15, 28
-	tr_mon GOLDEEN
-	tr_mon POLIWAG
-	tr_mon HORSEA
+	def_trainer 15, 54
+	tr_mon PERSIAN
+		tr_moves HYPNOSIS, SUCKER_PUNCH, PLAY_ROUGH, SLASH
+	tr_mon PERRSERKER
+		tr_moves METAL_CLAW, HYPNOSIS, SHADOW_CLAW, AERIAL_ACE
+	tr_mon GLACEON
+		tr_moves ICY_WIND, CHARM_VOICE, SHADOW_BALL, ICE_SHARD
 	end_trainer
 
 ; Route 20
@@ -926,10 +934,13 @@ HikerData:
 BikerData:
 	def_trainer_class BIKER
 ; Route 13
-	def_trainer 1, 28
-	tr_mon KOFFING
-	tr_mon KOFFING
-	tr_mon KOFFING
+	def_trainer 1, 54
+	tr_mon MUK
+		tr_moves GUNK_SHOT, SUCKER_PUNCH, MEMENTO, EXPLOSION
+	tr_mon ARCANINE
+		tr_moves FLARE_BLITZ, ROCK_SLIDE, EXTREMESPEED, PLAY_ROUGH
+	tr_mon ELECTRODE
+		tr_moves THUNDERBOLT, ENERGY_BALL, EXPLOSION
 	end_trainer
 
 ; Route 14
@@ -1447,15 +1458,18 @@ BeautyData:
 	end_trainer
 
 ; Route 13
-	def_trainer 4, 27
-	tr_mon RATTATA
-	tr_mon PIKACHU
-	tr_mon RATTATA
+	def_trainer 4, 54
+	tr_mon RAICHU
+		tr_moves VOLT_TACKLE, SURF, FLY, DRAIN_KISS
+	tr_mon STARMIE
+		tr_moves SURF, BLIZZARD, THUNDERBOLT, PSYCHIC_M
 	end_trainer
 
-	def_trainer 5, 29
-	tr_mon CLEFAIRY
-	tr_mon MEOWTH
+	def_trainer 5, 54
+	tr_mon CHANSEY
+		tr_moves SEISMIC_TOSS, THUNDER_WAVE, SOFTBOILED, DEFENSE_CURL
+	tr_mon DODRIO
+		tr_moves DRILL_PECK, DRILL_RUN, MEGA_KICK
 	end_trainer
 
 ; Route 20
@@ -1659,24 +1673,31 @@ TamerData:
 BirdKeeperData:
 	def_trainer_class BIRD_KEEPER
 ; Route 13
-	def_trainer 1, 29
-	tr_mon PIDGEY
-	tr_mon PIDGEOTTO
+	def_trainer 1, 54
+	tr_mon PIDGEOT
+		tr_moves RAZOR_WIND, SKY_ATTACK, TWISTER, FEINT_ATTACK
+	tr_mon SIRFETCHD
+		tr_moves BODY_SLAM, SKY_ATTACK, RAZOR_WIND, KARATE_CHOP
+	tr_mon GOLDUCK
+		tr_moves HYDRO_PUMP, PSYCHIC_M, AGILITY, AMNESIA
 	end_trainer
 
-	def_trainer 2, 25
-	tr_mon SPEAROW
-	tr_mon PIDGEY
-	tr_mon PIDGEY
-	tr_mon SPEAROW
-	tr_mon SPEAROW
-	end_trainer
-
-	def_trainer 3, 26
-	tr_mon PIDGEY
-	tr_mon PIDGEOTTO
-	tr_mon SPEAROW
+	def_trainer 2, 54
 	tr_mon FEAROW
+		tr_moves RAZOR_WIND, SKY_ATTACK, SUCKER_PUNCH, DRILL_RUN
+	tr_mon MAGMAR
+		tr_moves THUNDERPUNCH, FIRE_PUNCH, ICE_PUNCH, SUCKER_PUNCH
+	tr_mon TENTACRUEL
+		tr_moves SCALD, TOXIC, GUNK_SHOT, ICY_WIND
+	end_trainer
+
+	def_trainer 3, 54
+	tr_mon CHARIZARD
+		tr_moves FLAMETHROWER, WINGBEAT, DRAGON_PULSE, METAL_CLAW
+	tr_mon GYARADOS
+		tr_moves IRON_HEAD, TWISTER, WATERFALL, DRAGON_PULSE
+	tr_mon PORYGON2
+		tr_moves THUNDER_WAVE, ICE_BEAM, FLASH_CANNON, AERIAL_ACE
 	end_trainer
 
 ; Route 14
@@ -2657,11 +2678,11 @@ BlaineData:
 	def_trainer_class BLAINE
 	def_trainer 1, TRAINERTYPE_MULTI_LEVELS
 	tr_mon 84, CHARIZARD
-		tr_moves DRACO_METEOR, BLAST_BURN, EARTHQUAKE, WILL_O_WISP
+		tr_moves DRACO_METEOR, BLAST_BURN, EARTHQUAKE, SOLARBEAM
 	tr_mon 84, BLISSEY
 		tr_moves THUNDER_WAVE, SOFTBOILED, THUNDERBOLT, ICE_BEAM
-	tr_mon 84, MOLTRES
-		tr_moves FIRE_BLAST, DRILL_PECK, SOLARBEAM, WILL_O_WISP
+	tr_mon 84, TAUROS
+		tr_moves FLARE_BLITZ, SUPERPOWER, SOLARBEAM, HYPER_BEAM
 	tr_mon 84, RAPIDASH
 		tr_moves HORN_DRILL, HYPNOSIS, FLARE_BLITZ, DRILL_RUN
 	tr_mon 84, ARCANINE
